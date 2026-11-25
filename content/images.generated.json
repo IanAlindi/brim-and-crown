@@ -1,0 +1,423 @@
+{
+  "hats": {
+    "corduroy-camp-cap": {
+      "src": "/products/corduroy-camp-cap/hat",
+      "width": 2118,
+      "height": 1695,
+      "variants": [
+        {
+          "w": 1200,
+          "h": 960,
+          "avif": "/products/corduroy-camp-cap/hat-1200.avif",
+          "webp": "/products/corduroy-camp-cap/hat-1200.webp"
+        },
+        {
+          "w": 640,
+          "h": 512,
+          "avif": "/products/corduroy-camp-cap/hat-640.avif",
+          "webp": "/products/corduroy-camp-cap/hat-640.webp"
+        },
+        {
+          "w": 360,
+          "h": 288,
+          "avif": "/products/corduroy-camp-cap/hat-360.avif",
+          "webp": "/products/corduroy-camp-cap/hat-360.webp"
+        }
+      ]
+    },
+    "faded-olive-dad-cap": {
+      "src": "/products/faded-olive-dad-cap/hat",
+      "width": 2048,
+      "height": 1858,
+      "variants": [
+        {
+          "w": 1200,
+          "h": 1089,
+          "avif": "/products/faded-olive-dad-cap/hat-1200.avif",
+          "webp": "/products/faded-olive-dad-cap/hat-1200.webp"
+        },
+        {
+          "w": 640,
+          "h": 581,
+          "avif": "/products/faded-olive-dad-cap/hat-640.avif",
+          "webp": "/products/faded-olive-dad-cap/hat-640.webp"
+        },
+        {
+          "w": 360,
+          "h": 327,
+          "avif": "/products/faded-olive-dad-cap/hat-360.avif",
+          "webp": "/products/faded-olive-dad-cap/hat-360.webp"
+        }
+      ]
+    },
+    "faux-fur-bucket": {
+      "src": "/products/faux-fur-bucket/hat",
+      "width": 2046,
+      "height": 1776,
+      "variants": [
+        {
+          "w": 1200,
+          "h": 1042,
+          "avif": "/products/faux-fur-bucket/hat-1200.avif",
+          "webp": "/products/faux-fur-bucket/hat-1200.webp"
+        },
+        {
+          "w": 640,
+          "h": 556,
+          "avif": "/products/faux-fur-bucket/hat-640.avif",
+          "webp": "/products/faux-fur-bucket/hat-640.webp"
+        },
+        {
+          "w": 360,
+          "h": 312,
+          "avif": "/products/faux-fur-bucket/hat-360.avif",
+          "webp": "/products/faux-fur-bucket/hat-360.webp"
+        }
+      ]
+    },
+    "fisherman-cap": {
+      "src": "/products/fisherman-cap/hat",
+      "width": 2003,
+      "height": 1637,
+      "variants": [
+        {
+          "w": 1200,
+          "h": 981,
+          "avif": "/products/fisherman-cap/hat-1200.avif",
+          "webp": "/products/fisherman-cap/hat-1200.webp"
+        },
+        {
+          "w": 640,
+          "h": 523,
+          "avif": "/products/fisherman-cap/hat-640.avif",
+          "webp": "/products/fisherman-cap/hat-640.webp"
+        },
+        {
+          "w": 360,
+          "h": 294,
+          "avif": "/products/fisherman-cap/hat-360.avif",
+          "webp": "/products/fisherman-cap/hat-360.webp"
+        }
+      ]
+    },
+    "flame-fitted": {
+      "src": "/products/flame-fitted/hat",
+      "width": 2080,
+      "height": 1715,
+      "variants": [
+        {
+          "w": 1200,
+          "h": 989,
+          "avif": "/products/flame-fitted/hat-1200.avif",
+          "webp": "/products/flame-fitted/hat-1200.webp"
+        },
+        {
+          "w": 640,
+          "h": 528,
+          "avif": "/products/flame-fitted/hat-640.avif",
+          "webp": "/products/flame-fitted/hat-640.webp"
+        },
+        {
+          "w": 360,
+          "h": 297,
+          "avif": "/products/flame-fitted/hat-360.avif",
+          "webp": "/products/flame-fitted/hat-360.webp"
+        }
+      ]
+    },
+    "graffiti-trucker": {
+      "src": "/products/graffiti-trucker/hat",
+      "width": 2118,
+      "height": 1874,
+      "variants": [
+        {
+          "w": 1200,
+          "h": 1062,
+          "avif": "/products/graffiti-trucker/hat-1200.avif",
+          "webp": "/products/graffiti-trucker/hat-1200.webp"
+        },
+        {
+          "w": 640,
+          "h": 566,
+          "avif": "/products/graffiti-trucker/hat-640.avif",
+          "webp": "/products/graffiti-trucker/hat-640.webp"
+        },
+        {
+          "w": 360,
+          "h": 319,
+          "avif": "/products/graffiti-trucker/hat-360.avif",
+          "webp": "/products/graffiti-trucker/hat-360.webp"
+        }
+      ]
+    },
+    "patchwork-cap": {
+      "src": "/products/patchwork-cap/hat",
+      "width": 2043,
+      "height": 1973,
+      "variants": [
+        {
+          "w": 1200,
+          "h": 1159,
+          "avif": "/products/patchwork-cap/hat-1200.avif",
+          "webp": "/products/patchwork-cap/hat-1200.webp"
+        },
+        {
+          "w": 640,
+          "h": 618,
+          "avif": "/products/patchwork-cap/hat-640.avif",
+          "webp": "/products/patchwork-cap/hat-640.webp"
+        },
+        {
+          "w": 360,
+          "h": 348,
+          "avif": "/products/patchwork-cap/hat-360.avif",
+          "webp": "/products/patchwork-cap/hat-360.webp"
+        }
+      ]
+    },
+    "splatter-bucket": {
+      "src": "/products/splatter-bucket/hat",
+      "width": 2073,
+      "height": 1676,
+      "variants": [
+        {
+          "w": 1200,
+          "h": 970,
+          "avif": "/products/splatter-bucket/hat-1200.avif",
+          "webp": "/products/splatter-bucket/hat-1200.webp"
+        },
+        {
+          "w": 640,
+          "h": 517,
+          "avif": "/products/splatter-bucket/hat-640.avif",
+          "webp": "/products/splatter-bucket/hat-640.webp"
+        },
+        {
+          "w": 360,
+          "h": 291,
+          "avif": "/products/splatter-bucket/hat-360.avif",
+          "webp": "/products/splatter-bucket/hat-360.webp"
+        }
+      ]
+    },
+    "stencil-snapback": {
+      "src": "/products/stencil-snapback/hat",
+      "width": 2076,
+      "height": 1683,
+      "variants": [
+        {
+          "w": 1200,
+          "h": 973,
+          "avif": "/products/stencil-snapback/hat-1200.avif",
+          "webp": "/products/stencil-snapback/hat-1200.webp"
+        },
+        {
+          "w": 640,
+          "h": 519,
+          "avif": "/products/stencil-snapback/hat-640.avif",
+          "webp": "/products/stencil-snapback/hat-640.webp"
+        },
+        {
+          "w": 360,
+          "h": 292,
+          "avif": "/products/stencil-snapback/hat-360.avif",
+          "webp": "/products/stencil-snapback/hat-360.webp"
+        }
+      ]
+    },
+    "sun-visor": {
+      "src": "/products/sun-visor/hat",
+      "width": 2096,
+      "height": 1655,
+      "variants": [
+        {
+          "w": 1200,
+          "h": 948,
+          "avif": "/products/sun-visor/hat-1200.avif",
+          "webp": "/products/sun-visor/hat-1200.webp"
+        },
+        {
+          "w": 640,
+          "h": 505,
+          "avif": "/products/sun-visor/hat-640.avif",
+          "webp": "/products/sun-visor/hat-640.webp"
+        },
+        {
+          "w": 360,
+          "h": 284,
+          "avif": "/products/sun-visor/hat-360.avif",
+          "webp": "/products/sun-visor/hat-360.webp"
+        }
+      ]
+    }
+  },
+  "sides": {
+    "faded-olive-dad-cap": {
+      "src": "/products/faded-olive-dad-cap/side",
+      "width": 1933,
+      "height": 1059,
+      "variants": [
+        {
+          "w": 1400,
+          "h": 767,
+          "avif": "/products/faded-olive-dad-cap/side-1400.avif",
+          "webp": "/products/faded-olive-dad-cap/side-1400.webp"
+        },
+        {
+          "w": 800,
+          "h": 438,
+          "avif": "/products/faded-olive-dad-cap/side-800.avif",
+          "webp": "/products/faded-olive-dad-cap/side-800.webp"
+        }
+      ]
+    }
+  },
+  "worn": {
+    "biashara-street": {
+      "src": "/worn/biashara-street",
+      "width": 1536,
+      "height": 2048,
+      "variants": [
+        {
+          "w": 1400,
+          "h": 1867,
+          "avif": "/worn/biashara-street-1400.avif",
+          "webp": "/worn/biashara-street-1400.webp"
+        },
+        {
+          "w": 800,
+          "h": 1067,
+          "avif": "/worn/biashara-street-800.avif",
+          "webp": "/worn/biashara-street-800.webp"
+        }
+      ]
+    },
+    "kenyatta-avenue": {
+      "src": "/worn/kenyatta-avenue",
+      "width": 2048,
+      "height": 1536,
+      "variants": [
+        {
+          "w": 1400,
+          "h": 1050,
+          "avif": "/worn/kenyatta-avenue-1400.avif",
+          "webp": "/worn/kenyatta-avenue-1400.webp"
+        },
+        {
+          "w": 800,
+          "h": 600,
+          "avif": "/worn/kenyatta-avenue-800.avif",
+          "webp": "/worn/kenyatta-avenue-800.webp"
+        }
+      ]
+    },
+    "kilimani": {
+      "src": "/worn/kilimani",
+      "width": 1536,
+      "height": 2048,
+      "variants": [
+        {
+          "w": 1400,
+          "h": 1867,
+          "avif": "/worn/kilimani-1400.avif",
+          "webp": "/worn/kilimani-1400.webp"
+        },
+        {
+          "w": 800,
+          "h": 1067,
+          "avif": "/worn/kilimani-800.avif",
+          "webp": "/worn/kilimani-800.webp"
+        }
+      ]
+    },
+    "ngong-road": {
+      "src": "/worn/ngong-road",
+      "width": 1536,
+      "height": 2048,
+      "variants": [
+        {
+          "w": 1400,
+          "h": 1867,
+          "avif": "/worn/ngong-road-1400.avif",
+          "webp": "/worn/ngong-road-1400.webp"
+        },
+        {
+          "w": 800,
+          "h": 1067,
+          "avif": "/worn/ngong-road-800.avif",
+          "webp": "/worn/ngong-road-800.webp"
+        }
+      ]
+    },
+    "uhuru-park": {
+      "src": "/worn/uhuru-park",
+      "width": 2028,
+      "height": 1534,
+      "variants": [
+        {
+          "w": 1400,
+          "h": 1059,
+          "avif": "/worn/uhuru-park-1400.avif",
+          "webp": "/worn/uhuru-park-1400.webp"
+        },
+        {
+          "w": 800,
+          "h": 605,
+          "avif": "/worn/uhuru-park-800.avif",
+          "webp": "/worn/uhuru-park-800.webp"
+        }
+      ]
+    },
+    "westlands": {
+      "src": "/worn/westlands",
+      "width": 1536,
+      "height": 2048,
+      "variants": [
+        {
+          "w": 1400,
+          "h": 1867,
+          "avif": "/worn/westlands-1400.avif",
+          "webp": "/worn/westlands-1400.webp"
+        },
+        {
+          "w": 800,
+          "h": 1067,
+          "avif": "/worn/westlands-800.avif",
+          "webp": "/worn/westlands-800.webp"
+        }
+      ]
+    }
+  },
+  "portrait": {
+    "src": "/portrait/portrait",
+    "width": 1536,
+    "height": 1793,
+    "variants": [
+      {
+        "w": 1400,
+        "h": 1634,
+        "avif": "/portrait/portrait-1400.avif",
+        "webp": "/portrait/portrait-1400.webp"
+      },
+      {
+        "w": 900,
+        "h": 1051,
+        "avif": "/portrait/portrait-900.avif",
+        "webp": "/portrait/portrait-900.webp"
+      },
+      {
+        "w": 600,
+        "h": 700,
+        "avif": "/portrait/portrait-600.avif",
+        "webp": "/portrait/portrait-600.webp"
+      }
+    ],
+    "head": {
+      "top": 0.005577244841048522,
+      "bottom": 0.5041829336307864,
+      "left": 0.24869791666666666,
+      "right": 0.7578125,
+      "cx": 0.5032552083333334
+    }
+  }
+}

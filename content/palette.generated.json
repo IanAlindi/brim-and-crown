@@ -1,0 +1,162 @@
+{
+  "corduroy-camp-cap": {
+    "swatch": "#b54520",
+    "hue": 38,
+    "chroma": 0.154,
+    "tint": "#f4d7ce",
+    "deep": "#472217",
+    "ink": "#1e130f",
+    "soft": "#5a4c48",
+    "tintC": 0.035,
+    "contrast": {
+      "ink_on_tint": 13.38,
+      "soft_on_tint": 6.03,
+      "deep_on_tint": 10.24,
+      "deep_on_paper": 9.84
+    }
+  },
+  "faded-olive-dad-cap": {
+    "swatch": "#666848",
+    "hue": 110.8,
+    "chroma": 0.047,
+    "tint": "#dfe1c6",
+    "deep": "#2f3006",
+    "ink": "#16170c",
+    "soft": "#505144",
+    "tintC": 0.035,
+    "contrast": {
+      "ink_on_tint": 13.53,
+      "soft_on_tint": 6.04,
+      "deep_on_tint": 10.17,
+      "deep_on_paper": 9.6
+    }
+  },
+  "faux-fur-bucket": {
+    "swatch": "#aa89b6",
+    "hue": 316.9,
+    "chroma": 0.074,
+    "tint": "#e8d7ee",
+    "deep": "#3a2442",
+    "ink": "#1a131c",
+    "soft": "#544d57",
+    "tintC": 0.035,
+    "contrast": {
+      "ink_on_tint": 13.33,
+      "soft_on_tint": 5.97,
+      "deep_on_tint": 10.18,
+      "deep_on_paper": 9.83
+    }
+  },
+  "fisherman-cap": {
+    "swatch": "#27382e",
+    "hue": 158.4,
+    "chroma": 0.029,
+    "tint": "#cce6d5",
+    "deep": "#0c3722",
+    "ink": "#0e1913",
+    "soft": "#47534c",
+    "tintC": 0.035,
+    "contrast": {
+      "ink_on_tint": 13.58,
+      "soft_on_tint": 6.07,
+      "deep_on_tint": 10,
+      "deep_on_paper": 9.37
+    }
+  },
+  "flame-fitted": {
+    "swatch": "#5b91c7",
+    "hue": 249.5,
+    "chroma": 0.099,
+    "tint": "#cde0f5",
+    "deep": "#13304b",
+    "ink": "#0f171f",
+    "soft": "#48515b",
+    "tintC": 0.035,
+    "contrast": {
+      "ink_on_tint": 13.4,
+      "soft_on_tint": 5.98,
+      "deep_on_tint": 10.04,
+      "deep_on_paper": 9.57
+    }
+  },
+  "graffiti-trucker": {
+    "swatch": "#e63e8a",
+    "hue": 357.8,
+    "chroma": 0.212,
+    "tint": "#f3d5de",
+    "deep": "#45202e",
+    "ink": "#1e1216",
+    "soft": "#594b50",
+    "tintC": 0.035,
+    "contrast": {
+      "ink_on_tint": 13.34,
+      "soft_on_tint": 6.04,
+      "deep_on_tint": 10.26,
+      "deep_on_paper": 9.9
+    }
+  },
+  "patchwork-cap": {
+    "swatch": "#323c4f",
+    "hue": 264.3,
+    "chroma": 0.036,
+    "tint": "#d2def6",
+    "deep": "#1e2d4c",
+    "ink": "#11161f",
+    "soft": "#4a505b",
+    "tintC": 0.035,
+    "contrast": {
+      "ink_on_tint": 13.4,
+      "soft_on_tint": 5.99,
+      "deep_on_tint": 10.11,
+      "deep_on_paper": 9.67
+    }
+  },
+  "splatter-bucket": {
+    "swatch": "#c0551c",
+    "hue": 44.3,
+    "chroma": 0.153,
+    "tint": "#f3d7cc",
+    "deep": "#462313",
+    "ink": "#1e130f",
+    "soft": "#5a4d47",
+    "tintC": 0.035,
+    "contrast": {
+      "ink_on_tint": 13.33,
+      "soft_on_tint": 5.95,
+      "deep_on_tint": 10.2,
+      "deep_on_paper": 9.83
+    }
+  },
+  "stencil-snapback": {
+    "swatch": "#064e1e",
+    "hue": 148.5,
+    "chroma": 0.102,
+    "tint": "#dbdfdb",
+    "deep": "#2a302a",
+    "ink": "#141715",
+    "soft": "#4e514e",
+    "tintC": 0.008,
+    "contrast": {
+      "ink_on_tint": 13.4,
+      "soft_on_tint": 5.97,
+      "deep_on_tint": 10.03,
+      "deep_on_paper": 9.55
+    }
+  },
+  "sun-visor": {
+    "swatch": "#efb618",
+    "hue": 85.1,
+    "chroma": 0.161,
+    "tint": "#e9ddc4",
+    "deep": "#3b2b02",
+    "ink": "#1a150b",
+    "soft": "#554f44",
+    "tintC": 0.035,
+    "contrast": {
+      "ink_on_tint": 13.5,
+      "soft_on_tint": 6.03,
+      "deep_on_tint": 10.18,
+      "deep_on_paper": 9.69
+    }
+  }
+}

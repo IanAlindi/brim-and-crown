@@ -1,0 +1,68 @@
+/* The Crowning: every coordinate derives from the portrait's measured head (see Hero.tsx vars). */
+.hero { position: relative; }
+.hero-stage {
+  position: relative; height: 100svh; min-height: 620px; overflow: hidden; perspective: 900px;
+  --ph: min(72svh, 920px);
+  --pw: calc(var(--ph) * var(--p-ar));
+  --head-top: calc(100svh - var(--ph) + var(--ph) * var(--h-top));
+  --head-w: calc(var(--pw) * var(--h-w));
+  --head-cx: calc(50% + var(--pw) * (var(--h-cx) - 0.5));
+  --hat-w: calc(var(--head-w) * var(--fit-s));
+  --hat-h: calc(var(--hat-w) * var(--hat-ar));
+  --hat-l: calc(var(--head-cx) - var(--hat-w) / 2 + var(--hat-w) * var(--fit-x));
+  --hat-t: calc(var(--head-top) + var(--hat-h) * var(--fit-y));
+  --base: calc(var(--hat-t) + var(--hat-h) * 0.8);
+  --fs: clamp(3rem, 6.6vw, 7rem);
+}
+@media (max-height: 700px) and (min-width: 768px) { .hero-stage { min-height: 700px; } }
+
+.hero-portrait { position: absolute; bottom: 0; left: 50%; height: var(--ph); width: var(--pw); transform: translateX(-50%); }
+.hero-portrait picture, .hero-portrait img { height: 100%; width: 100% !important; object-fit: contain; }
+/* fade the portrait into the room at the chest, like a print fading off the paper */
+.hero-portrait { -webkit-mask-image: linear-gradient(#000 70%, transparent 100%); mask-image: linear-gradient(#000 70%, transparent 100%); }
+
+.hero-hat { position: absolute; z-index: 3; left: var(--hat-l); top: var(--hat-t); width: var(--hat-w); transform-origin: 50% 70%; will-change: transform; }
+.hero-callouts { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.hero-hat-turn { transform-origin: 50% 70%; }
+.hero-callouts polyline { fill: none; stroke: var(--deep); stroke-width: .3; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset var(--breath) var(--ease-soft); }
+.hero-label { position: absolute; white-space: nowrap; color: var(--deep); transform: translate(6px, -50%); opacity: 0; transition: opacity var(--breath) var(--ease-soft); }
+.hero-label.is-left { transform: translate(calc(-100% - 6px), -50%); }
+.is-landed .hero-callouts polyline { stroke-dashoffset: 0; }
+.is-landed .hero-label { opacity: 1; }
+
+.hero-headline { position: absolute; inset: 0; margin: 0; pointer-events: none; z-index: 2; font-size: var(--fs); }
+.hero-left, .hero-right { position: absolute; top: calc(var(--base) - var(--fs) * 0.8); display: flex; flex-direction: column; }
+.hero-left { right: calc(100% - var(--hat-l) + 28px); text-align: right; align-items: flex-end; }
+.hero-right { left: calc(var(--hat-l) + var(--hat-w) + 28px); }
+.hero-line { display: block; white-space: nowrap; font-stretch: 75%; font-weight: 800; letter-spacing: 0; transition: font-stretch var(--breath) var(--ease-soft), font-weight var(--breath) var(--ease-soft), letter-spacing var(--breath) var(--ease-soft); }
+.is-landed .hero-line { font-stretch: 104%; font-weight: 700; letter-spacing: -0.02em; }
+
+.hero-foot { position: absolute; inset-inline: 0; bottom: 6vh; z-index: 4; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; pointer-events: none; }
+.hero-foot > * { pointer-events: auto; }
+.hero-foot.is-mobile { display: none; }
+.hero-sub { max-width: 28ch; font-size: 19px; line-height: 1.35; margin: 0; }
+.hero-actions { display: flex; gap: 32px; margin: 0; font-size: 16px; }
+
+@media (max-width: 767px) {
+  .hero-stage {
+    --pw: min(100vw, calc(58svh * var(--p-ar)));
+    --ph: calc(var(--pw) / var(--p-ar));
+    --fs: clamp(2.6rem, 13vw, 4rem);
+    --head-cx: 50%;
+  }
+  .hero-headline { inset: auto 0 auto 0; top: calc(var(--nav-h) + 20px); position: absolute; padding-inline: var(--margin); }
+  .hero-left, .hero-right { position: static; display: inline; text-align: left; align-items: flex-start; }
+  .hero-left .hero-line { display: inline; }
+  .hero-right .hero-line { display: block; }
+  .hero-left .hero-line + .hero-line::before { content: " "; }
+  .hero-right::before { content: ""; display: block; }
+  .hero-foot.is-desktop { display: none; }
+  .hero-foot.is-mobile { position: static; display: block; padding-block: 24px 8px; }
+  .hero-sub { font-size: 18px; }
+  .hero-actions { display: grid; gap: 0; margin-top: 16px; }
+  .hero-actions .link { display: flex; justify-content: space-between; background: none; padding: 16px 0; border-top: 1px solid var(--hairline); }
+  .hero-actions .link::after { content: "→"; }
+  .hero-label, .hero-callouts { display: none; }
+}
+
+[data-motion="reduced"] .hero-stage { height: auto; min-height: 100svh; }
