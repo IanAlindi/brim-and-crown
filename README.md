@@ -8,7 +8,7 @@ delivery terms are made up, and the footer says so.
 
 ## Run it
 
-Run these in the `taji` folder (its parent folder forwards `npm run dev`, `build`, `start` and `test` here too).
+Run these in the `brim-and-crown` folder.
 One command per line: Windows PowerShell 5.1 does not accept `&&`.
 
 ```bash
