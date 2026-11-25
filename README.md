@@ -8,10 +8,14 @@ delivery terms are made up, and the footer says so.
 
 ## Run it
 
+Run these in the `taji` folder (its parent folder forwards `npm run dev`, `build`, `start` and `test` here too).
+One command per line: Windows PowerShell 5.1 does not accept `&&`.
+
 ```bash
 npm install
-npm run dev            # http://localhost:3000
-npm run build && npm run start
+npm run dev            # http://localhost:3000, live reload
+npm run build          # production build
+npm run start          # serves the build at http://localhost:3000
 npm test               # Kenyan phone formats + WhatsApp links (vitest)
 ```
 

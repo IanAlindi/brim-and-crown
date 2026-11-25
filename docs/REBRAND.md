@@ -36,7 +36,9 @@ Everything brand-specific is in **two files and one folder**. Nothing else needs
 ## 4. Check (5 minutes)
 
 ```bash
-npm test && npm run build && npm run start
+npm test
+npm run build
+npm run start
 ```
 
 Open `/`, one product page, `/checkout` and `/?reduced`. Share a product link in WhatsApp to see its preview card.

@@ -59,7 +59,7 @@ Phases 1–5 were built in one run without stops. Review items are at the bottom
 - [x] Final screenshots → screenshots/final
 
 ## For the designer's review
-1. The whole site at `npm run build && npm run start`; `/?reduced` for reduced motion.
+1. The whole site: `npm run build`, then `npm run start` (one per line in PowerShell); `/?reduced` for reduced motion.
 2. JS weight and main-thread time (README, Performance) — decide whether to do the server-component refactor.
 3. Hero copy and product names/prices are placeholders I wrote (DESIGN.md, "Copy changes").
 4. Magnific's commercial-use terms for the generated images before any client launch.
