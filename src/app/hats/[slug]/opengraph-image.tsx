@@ -3,9 +3,10 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { getProduct, products } from "@content/products";
 import { brand } from "@/brand/brand.config";
+import { asJpeg } from "@/app/_og/jpeg";
 
 export const size = { width: 1200, height: 630 };
-export const contentType = "image/png";
+export const contentType = "image/jpeg";
 export const alt = "Hat placard";
 export function generateStaticParams() { return products.map((p) => ({ slug: p.slug })); }
 
@@ -14,7 +15,7 @@ export default async function Og({ params }: { params: Promise<{ slug: string }>
   const p = getProduct((await params).slug)!;
   const png = await readFile(join(process.cwd(), "public", "products", p.slug, "hat-og.png"));
   const src = `data:image/png;base64,${png.toString("base64")}`;
-  return new ImageResponse(
+  return asJpeg(new ImageResponse(
     (
       <div style={{ width: "100%", height: "100%", display: "flex", background: "#d7d9dc", color: "#131519", padding: 56 }}>
         <div style={{ flex: 1, display: "flex", alignItems: "center", justifyContent: "center", background: p.palette.tint }}>
@@ -35,5 +36,5 @@ export default async function Og({ params }: { params: Promise<{ slug: string }>
       </div>
     ),
     size,
-  );
+  ));
 }

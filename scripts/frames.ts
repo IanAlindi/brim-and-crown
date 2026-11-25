@@ -197,6 +197,17 @@ async function portrait() {
       .composite([{ input: colourHat, left: box.left, top: box.top }]).png().toBuffer();
     // the exact cap as worn: this is what falls during the descent, so the hand-over to the worn photo is seamless
     const cut = capCut ? await encode(sharp(capCut), join(dir, `worn-${slug}-cap`), [900, 520], true) : undefined;
+    // a small PNG for the home link preview (next/og cannot read AVIF/WebP): head and shoulders, fading out at the chest
+    {
+      const crop = { left: Math.round(W * 0.06), top: Math.round(H * 0.09), width: Math.round(W * 0.88), height: Math.round(H * 0.69) };
+      const og = await sharp(final).extract(crop).resize({ width: 600 }).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+      const { width: ow, height: oh } = og.info;
+      for (let y = Math.floor(oh * 0.7); y < oh; y++) {
+        const f = Math.max(0, (oh - y) / (oh * 0.3));
+        for (let x = 0; x < ow; x++) og.data[(y * ow + x) * 4 + 3] = Math.round(og.data[(y * ow + x) * 4 + 3] * f);
+      }
+      await sharp(og.data, { raw: { width: ow, height: oh, channels: 4 } }).png({ compressionLevel: 9 }).toFile(join(dir, `og-${slug}.png`));
+    }
     worn[slug] = {
       variants: await encode(sharp(final), join(dir, `worn-${slug}`), [1400, 900, 600], true),
       hatBox: { l: box.left / W, t: box.top / H, w: box.width / W, h: box.height / H },

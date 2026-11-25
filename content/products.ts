@@ -159,6 +159,8 @@ export const rooms = [
 ];
 
 export const nightHat = "stencil-snapback";
+/** The worn portrait on the home page's link preview (WhatsApp, iMessage, social); must be in crowningOrder. */
+export const shareHat = "flame-fitted";
 export const anatomyHat = "faded-olive-dad-cap";
 
 export const worn = [
