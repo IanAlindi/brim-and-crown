@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { products } from "@content/products";
-import { brand } from "@/brand/brand.config";
+import { siteUrl } from "@/brand/site";
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = process.env.NEXT_PUBLIC_SITE_URL || `https://${brand.domain}`;
+  const base = siteUrl;
   return [{ url: base }, { url: `${base}/fit` }, ...products.map((p) => ({ url: `${base}/hats/${p.slug}` }))];
 }

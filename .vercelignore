@@ -1,0 +1,8 @@
+# Not needed to build or serve the site (and research/ holds third-party reference images that must not be published)
+assets-src
+research
+screenshots
+recordings
+lab
+.lighthouse
+tsconfig.tsbuildinfo

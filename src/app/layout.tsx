@@ -4,6 +4,7 @@ import "./globals.css";
 import "../components/sections/hero.css";
 import "../components/sections/sections.css";
 import { brand } from "@/brand/brand.config";
+import { siteUrl, isDemoDeploy } from "@/brand/site";
 import { MotionProvider } from "@/motion/MotionProvider";
 import { RecordMode } from "@/motion/RecordMode";
 import { Nav } from "@/components/Nav";
@@ -14,10 +15,9 @@ import { Footer } from "@/components/sections/Footer";
 const mona = Mona_Sans({ subsets: ["latin"], axes: ["wdth"], variable: "--font-mona", display: "swap" });
 const newsreader = Newsreader({ subsets: ["latin"], axes: ["opsz"], variable: "--font-newsreader", display: "swap" });
 
-const site = `https://${brand.domain}`;
-
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || site),
+  metadataBase: new URL(siteUrl),
+  ...(isDemoDeploy ? { robots: { index: false, follow: false } } : {}),
   title: { default: `${brand.name}: ${brand.tagline}`, template: `%s · ${brand.name}` },
   description: brand.description,
   openGraph: { type: "website", siteName: brand.name, locale: "en_KE" },

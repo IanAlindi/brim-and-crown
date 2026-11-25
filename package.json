@@ -27,7 +27,6 @@
     "zustand": "^5.1.0"
   },
   "devDependencies": {
-    "@rolldown/binding-win32-x64-msvc": "^1.2.19",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/culori": "^4.0.1",
     "@types/node": "^26.6.10",
@@ -39,5 +38,8 @@
     "tsx": "^4.23.15",
     "typescript": "^5.9.3",
     "vitest": "^5.1.1"
+  },
+  "optionalDependencies": {
+    "@rolldown/binding-win32-x64-msvc": "^1.2.19"
   }
 }
