@@ -66,3 +66,8 @@
 }
 
 [data-motion="reduced"] .hero-stage { height: auto; min-height: 100svh; }
+
+/* short screens: a slightly smaller portrait lowers the head so the upper callouts clear the nav */
+@media (max-height: 880px) and (min-width: 768px) {
+  .hero-stage { --ph: min(64svh, 920px); }
+}

@@ -32,6 +32,10 @@ Phases 1–5 were built in one run without stops. Review items are at the bottom
 - [x] One tempo (1200/900/450 ms, ease_soft); hat sway spring (settles ~0.6 s, ≤ 6°); colour bleed via OKLCH numbers
 - [x] Manifesto line reveals (width 75% → 100%), clip-path wipes + parallax via CSS scroll-driven animations
 - [x] Same-document View Transition from the Wall to product pages (falls back to plain navigation)
+  - fixed after a live run: clicking a hat crashed the page because Colour Rooms pinned its `<section>` (a direct child
+    of `<main>`), so React couldn't remove it; it now pins an inner div. The transition also waited on
+    requestAnimationFrame, which Chrome pauses during a transition; it now polls with a timer.
+- [x] Hero on short screens (≤ 880 px tall): smaller portrait so the upper callouts clear the nav
 - [x] Sound: Web Audio felt brush, thup, stitch ticks; off by default; persisted; muted when hidden
 - [x] Reduced motion: no pins, hat already on, room tinted, callouts shown → screenshots/phase-3
 - [ ] Room tone pad in Colour Rooms (optional in the brief): not built

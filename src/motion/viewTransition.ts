@@ -17,7 +17,8 @@ export function navigateWithHat(router: Router, href: string, slug: string, sour
     await new Promise<void>((resolve) => {
       const check = () => {
         const ready = location.pathname === href && document.querySelector(`[data-vt="${slug}"]`);
-        if (ready || performance.now() - t0 > 1500) resolve(); else requestAnimationFrame(check);
+        // setTimeout, not requestAnimationFrame: Chrome suspends rAF while a view transition's update callback runs
+        if (ready || performance.now() - t0 > 1500) resolve(); else setTimeout(check, 16);
       };
       check();
     });

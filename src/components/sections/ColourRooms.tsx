@@ -19,11 +19,12 @@ gsap.registerPlugin(ScrollTrigger);
 export function ColourRooms({ rooms }: { rooms: { p: Product; line: string }[] }) {
   const section = useRef<HTMLElement>(null);
   const track = useRef<HTMLDivElement>(null);
+  const pinEl = useRef<HTMLDivElement>(null);
   const { ready, reduced } = usePrefs();
 
   useEffect(() => {
-    if (!ready || !section.current || !track.current) return;
-    const el = section.current, tr = track.current;
+    if (!ready || !section.current || !track.current || !pinEl.current) return;
+    const el = section.current, tr = track.current, pinTarget = pinEl.current;
     const hues: number[] = [];
     rooms.forEach((r, k) => hues.push(k ? nearHue(hues[k - 1], r.p.palette.hue) : r.p.palette.hue));
     const mm = gsap.matchMedia();
@@ -33,7 +34,7 @@ export function ColourRooms({ rooms }: { rooms: { p: Product; line: string }[] }
         const tween = gsap.to(tr, {
           x: () => -(tr.scrollWidth - window.innerWidth), ease: "none",
           scrollTrigger: {
-            trigger: el, start: "top top", end: () => `+=${tr.scrollWidth - window.innerWidth}`, pin: true, scrub: 1, invalidateOnRefresh: true,
+            trigger: el, start: "top top", end: () => `+=${tr.scrollWidth - window.innerWidth}`, pin: pinTarget, scrub: 1, invalidateOnRefresh: true,
             onUpdate: (s) => {
               const f = s.progress * (rooms.length - 1), k = Math.min(rooms.length - 2, Math.floor(f)), t = f - k;
               const ease = t * t * (3 - 2 * t);
@@ -57,6 +58,9 @@ export function ColourRooms({ rooms }: { rooms: { p: Product; line: string }[] }
 
   return (
     <section ref={section} className="rooms" aria-labelledby="rooms-title">
+      {/* GSAP wraps the pinned element in a spacer; pinning this inner div (not the section, a direct child of
+          <main>) keeps React's unmount from failing when you navigate away. */}
+      <div ref={pinEl} className="rooms-pin">
       <div ref={track} className="rooms-track">
         {rooms.map(({ p, line }, k) => {
           const shape = p.image.variants.find((v) => v.w <= 640) ?? p.image.variants[0];
@@ -80,6 +84,7 @@ export function ColourRooms({ rooms }: { rooms: { p: Product; line: string }[] }
             </article>
           );
         })}
+      </div>
       </div>
     </section>
   );
