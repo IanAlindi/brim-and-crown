@@ -9,3 +9,5 @@ next-env.d.ts
 assets-src/**/*.png
 recordings/
 .lighthouse/
+
+.vercel
