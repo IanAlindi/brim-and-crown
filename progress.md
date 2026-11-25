@@ -57,6 +57,9 @@ Phases 1–5 were built in one run without stops. Review items are at the bottom
 - [x] Live demo on Vercel: https://brim-and-crown.vercel.app (noindex until `NEXT_PUBLIC_SITE_URL` is set); phone check → screenshots/live
 - [x] Home link preview: the hero's resting frame as a card (`src/app/opengraph-image.tsx`, `shareHat`); every preview
       card is served as JPEG, ~50 KB instead of ~350 KB PNG, under WhatsApp's reported ~300 KB limit
+- [x] Designer review 2: hero hat showed under the nav at the start on phones and short laptops (now starts fully
+      above the screen at any size); fit guide head redrawn as a real profile; footer credits Ian Fredrick Alindi
+      → screenshots/hero-start, screenshots/fix-head
 - [ ] Link-preview check in WhatsApp itself: share the link in a chat to confirm (tags and images verified live)
 - [x] White-label docs: docs/REBRAND.md, docs/SHOOT_GUIDE.md; pitch flag `NEXT_PUBLIC_PITCH_FOR`
 - [x] Paystack adapter behind `PAYSTACK_SECRET_KEY` with signature-checked, duplicate-safe webhook (untested: no keys)

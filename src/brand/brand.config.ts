@@ -33,9 +33,9 @@ export const brand = {
   tone: "cool" as "cool" | "warm",
   /** NEXT_PUBLIC_PITCH_FOR shows "Concept for <client>" in the footer. */
   pitchFor: process.env.NEXT_PUBLIC_PITCH_FOR || "",
-  designer: "<designer name>",
+  designer: "Ian Fredrick Alindi",
   disclaimer:
-    "is a concept shop by <designer name>. Hats are AI-generated examples; prices and delivery terms are fictional.",
+    "is a concept shop by Ian Fredrick Alindi. Hats are AI-generated examples; prices and delivery terms are fictional.",
 } as const;
 
 export type DeliveryZone = (typeof brand.delivery)[number];

@@ -45,11 +45,19 @@ export function FitGuide({ standalone = false, compact = false, onPick }: { stan
       <div className="wrap grid12 gap-y-12">
         <div ref={box} className={compact ? "col-span-4 md:col-span-4" : "col-span-4 md:col-span-5 md:col-start-2"}>
           <svg viewBox="0 0 320 340" className="fit-head" aria-hidden>
-            {/* head in profile, drawn as a single hairline */}
-            <path className="fit-outline" d="M182 318 C 182 286 176 266 190 252 C 206 238 214 226 212 210 C 224 206 234 198 228 188 C 226 182 238 180 236 170 C 234 160 244 158 242 146 C 240 132 238 118 232 104 C 222 62 190 32 142 30 C 92 28 58 62 52 108 C 48 140 58 166 74 184 C 86 198 88 220 84 246 C 80 270 74 296 70 318" />
-            <path className="fit-ear" d="M108 150 C 96 140 84 150 88 166 C 92 182 106 184 112 176" />
-            <path ref={tape} className="fit-tape" d="M44 118 C 80 132 160 134 238 120 C 250 118 250 112 238 110 C 160 98 80 100 44 112 C 36 114 36 118 44 118 Z" />
-            <text x="250" y="114" className="fit-tape-label">TAPE</text>
+            {/* a head in profile, facing right, in classic proportions: brow, nose base and chin a third apart, the ear
+                between brow and nose base, behind the middle of the skull. One hairline for the outline, finer lines for
+                the features. */}
+            <path className="fit-outline" d="M198 338 C 196 312 194 292 198 274 C 202 266 210 264 218 262 C 228 260 236 254 237 244 C 238 236 232 232 230 229 C 234 226 239 222 238 217 C 237 214 233 213 233 211 C 236 208 241 205 240 200 C 239 196 236 194 234 193 C 240 192 252 190 254 184 C 255 178 250 170 245 160 C 240 150 234 142 232 136 C 236 130 238 124 237 116 C 236 96 230 74 218 58 C 200 36 174 28 148 28 C 110 28 72 50 58 88 C 48 116 50 150 62 172 C 68 194 86 206 94 220 C 100 232 100 256 98 282 C 97 302 95 322 94 338" />
+            <path className="fit-detail" d="M130 198 C 130 214 132 228 140 236 C 156 250 186 258 214 262" />
+            <path className="fit-detail" d="M140 140 C 132 128 116 128 112 142 C 108 156 114 174 122 188 C 126 196 134 200 138 194" />
+            <path className="fit-detail" d="M132 150 C 124 146 120 154 124 164" />
+            <path className="fit-detail" d="M204 139 C 212 135 222 135 230 138" />
+            <path className="fit-detail" d="M210 150 C 214 147 220 147 224 150" />
+            <path className="fit-detail" d="M236 187 C 240 185 244 187 244 190" />
+            {/* the tape round the widest part: just above the eyebrows at the front, over the bump at the back, above the ear */}
+            <path ref={tape} className="fit-tape" d="M 49.8 128 A 94 9 -7.35 0 0 236.2 104 A 94 9 -7.35 0 0 49.8 128 Z" />
+            <text x="246" y="104" className="fit-tape-label">TAPE</text>
           </svg>
         </div>
         <div className={compact ? "col-span-4 md:col-span-8" : "col-span-4 md:col-span-5 md:col-start-8"}>

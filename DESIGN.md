@@ -229,7 +229,7 @@ Open Font License 1.1 (Production Type, on Google Fonts). Neither font is on the
 | Anatomy · strap | Adjustable from 54 to 61 cm with a brass slide. | Adjustable at the back. Every placard lists the size range. |
 | Midnight room | Usiku · A fitted wool cap for the hours after dark. | Midnight · A deep navy cap for the hours after dark. (Final line follows the hat we pick.) |
 | Delivery lane | …Free pickup at the studio. | …Free pickup at the shop. |
-| Footer disclaimer | TAJI is a concept store by &lt;designer name&gt;. Brand, products, prices and delivery terms are fictional. | Brim & Crown is a concept shop by &lt;designer name&gt;. Hats are AI-generated examples; prices and delivery terms are fictional. |
+| Footer disclaimer | TAJI is a concept store by &lt;designer name&gt;. Brand, products, prices and delivery terms are fictional. | Brim & Crown is a concept shop by Ian Fredrick Alindi. Hats are AI-generated examples; prices and delivery terms are fictional. |
 | Product names | Murram, Kahawa… (one invented name per hat) | Plain descriptive names ("Six-panel cap", "Bucket hat"); the colour name sits on the placard's second line. |
 
 ## Decisions made during the build (25 Nov 2026)

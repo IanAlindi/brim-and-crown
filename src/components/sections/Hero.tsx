@@ -62,14 +62,17 @@ export function Hero({ hats: all, portrait }: { hats: Product[]; portrait: Portr
     const mm = gsap.matchMedia();
     mm.add({ desktop: "(min-width: 768px)", mobile: "(max-width: 767px)" }, (ctx) => {
       const isDesktop = ctx.conditions?.desktop;
-      gsap.set(h, { yPercent: -260 });
+      // start fully above the screen whatever its height: lift the hat by its distance from the top of the stage,
+      // plus its own height with room for the tilt (a multiple of its height alone left it showing on short screens)
+      const startY = () => -(h.offsetTop + h.offsetHeight * 1.4 + 40);
+      gsap.set(h, { y: startY });
       gsap.set(turn, { rotation: -22, rotationY: 38, scale: 1.05, transformPerspective: 900 });
       // landing follows the smoothed playhead, not the raw scroll position, so the worn photo never appears early
       const tl = gsap.timeline({
-        scrollTrigger: { trigger: el, start: "top top", end: isDesktop ? "+=120%" : "+=90%", pin: true, scrub: 0.8, anticipatePin: 1 },
+        scrollTrigger: { trigger: el, start: "top top", end: isDesktop ? "+=120%" : "+=90%", pin: true, scrub: 0.8, anticipatePin: 1, invalidateOnRefresh: true },
         onUpdate: () => land(tl.time() >= 0.699),
       });
-      tl.to(h, { yPercent: 0, ease: "power1.out", duration: 0.7 }, 0).to(turn, { rotation: 0, rotationY: 0, scale: 1, ease: "power1.out", duration: 0.7 }, 0).to({}, { duration: 0.3 });
+      tl.fromTo(h, { y: startY }, { y: 0, ease: "power1.out", duration: 0.7 }, 0).to(turn, { rotation: 0, rotationY: 0, scale: 1, ease: "power1.out", duration: 0.7 }, 0).to({}, { duration: 0.3 });
       return () => { tl.scrollTrigger?.kill(); tl.kill(); };
     });
     return () => { mm.revert(); releaseHat("hero"); };
