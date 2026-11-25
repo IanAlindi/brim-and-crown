@@ -60,6 +60,8 @@ Phases 1–5 were built in one run without stops. Review items are at the bottom
 - [x] Designer review 2: hero hat showed under the nav at the start on phones and short laptops (now starts fully
       above the screen at any size); fit guide head redrawn as a real profile; footer credits Ian Fredrick Alindi
       → screenshots/hero-start, screenshots/fix-head
+- [x] Code on GitHub (private `IanAlindi/brim-and-crown`); Vercel is connected to it, so a push to `main` redeploys the
+      live site and other branches get private preview links (README, "Live demo and deploys")
 - [ ] Link-preview check in WhatsApp itself: share the link in a chat to confirm (tags and images verified live)
 - [x] White-label docs: docs/REBRAND.md, docs/SHOOT_GUIDE.md; pitch flag `NEXT_PUBLIC_PITCH_FOR`
 - [x] Paystack adapter behind `PAYSTACK_SECRET_KEY` with signature-checked, duplicate-safe webhook (untested: no keys)
