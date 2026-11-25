@@ -1,0 +1,268 @@
+{
+  "viewport": "1440x900",
+  "cssVars": {},
+  "fonts": [
+    [
+      "jws",
+      562
+    ],
+    [
+      "TNY",
+      284
+    ]
+  ],
+  "typeStyles": [
+    [
+      "div | 337.5px/253.125px | w400 | ls -8.1px | none",
+      262
+    ],
+    [
+      "div | 10px/12px | w400 | ls 0.2px | none",
+      230
+    ],
+    [
+      "div | 6px/12px | w400 | ls 0.2px | none",
+      115
+    ],
+    [
+      "div | 16px/normal | w400 | ls normal | none",
+      60
+    ],
+    [
+      "div | 10px/10px | w400 | ls 0.2px | none",
+      60
+    ],
+    [
+      "div | 12px/34px | w400 | ls -0.24px | none",
+      33
+    ],
+    [
+      "div | 11px/11px | w400 | ls normal | none",
+      27
+    ],
+    [
+      "span | 11px/11px | w400 | ls normal | none",
+      16
+    ],
+    [
+      "span | 257.5px/192.352px | w400 | ls normal | none",
+      11
+    ],
+    [
+      "a | 12px/14px | w400 | ls normal | none",
+      10
+    ],
+    [
+      "span | 50px/44px | w400 | ls -1px | none",
+      8
+    ],
+    [
+      "span | 11px/10px | w400 | ls normal | none",
+      4
+    ],
+    [
+      "div | 10px/10px | w400 | ls normal | none",
+      4
+    ],
+    [
+      "span | 50px/44px | w400 | ls -0.5px | none",
+      3
+    ],
+    [
+      "a | 12px/34px | w400 | ls -0.24px | none",
+      2
+    ],
+    [
+      "a | 10px/10px | w400 | ls normal | none",
+      1
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(186, 196, 184)",
+      86
+    ],
+    [
+      "rgb(30, 30, 30)",
+      40
+    ],
+    [
+      "rgb(255, 113, 203)",
+      33
+    ],
+    [
+      "rgb(217, 146, 153)",
+      31
+    ],
+    [
+      "rgb(50, 29, 68)",
+      31
+    ],
+    [
+      "rgb(115, 65, 48)",
+      31
+    ],
+    [
+      "rgb(30, 31, 40)",
+      30
+    ],
+    [
+      "rgb(204, 153, 51)",
+      29
+    ]
+  ],
+  "backgrounds": [
+    [
+      "rgb(30, 30, 30)",
+      4
+    ],
+    [
+      "rgb(186, 196, 184)",
+      4
+    ],
+    [
+      "rgb(204, 153, 51)",
+      2
+    ],
+    [
+      "rgb(255, 241, 206)",
+      2
+    ],
+    [
+      "rgb(217, 217, 217)",
+      2
+    ],
+    [
+      "rgb(42, 42, 42)",
+      2
+    ],
+    [
+      "rgb(240, 240, 240)",
+      2
+    ],
+    [
+      "rgb(217, 146, 153)",
+      2
+    ]
+  ],
+  "spacing": [
+    [
+      "30px",
+      262
+    ],
+    [
+      "2px",
+      60
+    ],
+    [
+      "12px",
+      35
+    ],
+    [
+      "1px",
+      30
+    ],
+    [
+      "9px",
+      30
+    ],
+    [
+      "13px",
+      30
+    ],
+    [
+      "15px",
+      9
+    ],
+    [
+      "24px",
+      8
+    ],
+    [
+      "20px",
+      3
+    ],
+    [
+      "11px",
+      1
+    ],
+    [
+      "4px",
+      1
+    ],
+    [
+      "67.5px",
+      1
+    ]
+  ],
+  "radii": [],
+  "transitions": [
+    [
+      "background 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+      68
+    ],
+    [
+      "color 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+      14
+    ]
+  ],
+  "maxWidths": [],
+  "libs": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "canvases": 2,
+    "framer": false,
+    "webflow": false,
+    "scripts": []
+  },
+  "sections": [
+    {
+      "tag": "div",
+      "cls": "",
+      "height": 44
+    },
+    {
+      "tag": "canvas",
+      "cls": "",
+      "height": 900
+    },
+    {
+      "tag": "ul",
+      "cls": "",
+      "height": 0
+    },
+    {
+      "tag": "a",
+      "cls": "line-w",
+      "height": 79
+    },
+    {
+      "tag": "a",
+      "cls": "line-w",
+      "height": 68
+    },
+    {
+      "tag": "div",
+      "cls": "",
+      "height": 900
+    },
+    {
+      "tag": "div",
+      "cls": "",
+      "height": 900
+    },
+    {
+      "tag": "canvas",
+      "cls": "",
+      "height": 900
+    },
+    {
+      "tag": "nav",
+      "cls": "",
+      "height": 0
+    }
+  ]
+}

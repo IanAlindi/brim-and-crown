@@ -1,0 +1,107 @@
+{
+  "viewport": "1440x900",
+  "cssVars": {
+    "--col-numb": "15",
+    "--grid-val": "calc(100/var(--col-numb))"
+  },
+  "fonts": [
+    [
+      "Libre Baskerville",
+      177
+    ]
+  ],
+  "typeStyles": [
+    [
+      "div | 22.5px/33.75px | w400 | ls normal | none",
+      152
+    ],
+    [
+      "div | 88.5px/88.5px | w400 | ls normal | none",
+      22
+    ],
+    [
+      "span | 13.5px/13.5px | w700 | ls normal | none",
+      1
+    ],
+    [
+      "div | 15px/22.5001px | w700 | ls normal | none",
+      1
+    ],
+    [
+      "p | 13.5px/18.75px | w400 | ls normal | none",
+      1
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(104, 20, 43)",
+      175
+    ],
+    [
+      "rgb(141, 59, 68)",
+      1
+    ],
+    [
+      "rgb(235, 225, 189)",
+      1
+    ]
+  ],
+  "backgrounds": [
+    [
+      "rgb(212, 80, 84)",
+      1
+    ]
+  ],
+  "spacing": [
+    [
+      "45px",
+      3
+    ],
+    [
+      "22.5px",
+      3
+    ],
+    [
+      "4.5px",
+      2
+    ],
+    [
+      "-22.5px",
+      1
+    ],
+    [
+      "33.75px",
+      1
+    ]
+  ],
+  "radii": [],
+  "transitions": [
+    [
+      "transform, opacity 0.75s, 0.75s cubic-bezier(0.215, 0.61, 0.355, 1), cubic-bezier(0.215, 0.61, 0.355, 1)",
+      1
+    ],
+    [
+      "filter 0.5s cubic-bezier(0.215, 0.61, 0.355, 1)",
+      1
+    ]
+  ],
+  "maxWidths": [],
+  "libs": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "canvases": 1,
+    "framer": false,
+    "webflow": false,
+    "scripts": []
+  },
+  "sections": [
+    {
+      "tag": "div",
+      "cls": "",
+      "height": 0
+    }
+  ]
+}

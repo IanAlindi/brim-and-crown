@@ -1,0 +1,530 @@
+{
+  "viewport": "1440x900",
+  "cssVars": {
+    "--r-globalnav-background-opened": "#fafafc",
+    "--r-globalnav-background-opened-dark": "#161617",
+    "--sk-focus-color": "#0071e3",
+    "--sk-focus-color-alt": "rgb(0,0,0)",
+    "--sk-focus-offset": "1px",
+    "--sk-focus-offset-container": "3px",
+    "--r-globalnav-height": "44px",
+    "--r-globalmessage-segment-height": "0px",
+    "--r-globalnav-segmentbar-height": "0px",
+    "--r-localnav-height": "calc(52px * var(--r-localnav-text-zoom-factor))",
+    "--r-localnav-stacked-height": "calc(66px * var(--r-localnav-text-zoom-factor))",
+    "--r-localnav-gn-height": "var(--r-globalnav-height, 44px)",
+    "--r-localnav-viewport-large-min-width": "1024px",
+    "--r-localnav-viewport-large-query": "min-width(1024px)",
+    "--r-localnav-viewport-medium-min-width": "834px",
+    "--r-localnav-viewport-medium-max-width": "1023px",
+    "--r-localnav-viewport-medium-query": "min-width(834px)",
+    "--r-localnav-viewport-small-min-width": "320px",
+    "--r-localnav-viewport-small-max-width": "833px",
+    "--r-localnav-viewport-small-query": "min-width(320px)",
+    "--r-localnav-text-zoom-factor": "1",
+    "--nav-height": "44px",
+    "--localnav-height": "52px",
+    "--inset-top-offset": "16px",
+    "--inset-border-radius": "10px",
+    "--inset-ribbon-width": "83.33333%",
+    "--inset-content-width": "80%",
+    "--locale-switcher-height": "70px",
+    "--sk-body-text-color": "rgb(29,29,31)",
+    "--sk-headline-text-color": "rgb(29,29,31)",
+    "--sk-body-background-color": "rgb(255,255,255)",
+    "--sk-body-font-stack": "text",
+    "--sk-default-stacked-margin": "0.4em",
+    "--sk-paragraph-plus-element-margin": "0.8em",
+    "--sk-headline-plus-first-element-margin": "0.8em",
+    "--sk-headline-plus-headline-margin": "0.4em",
+    "--sk-paragraph-plus-headline-margin": "1.6em",
+    "--sk-body-link-color": "rgb(0,102,204)",
+    "--sk-link-disabled-opacity": "0.42",
+    "--sk-footnote-font-size": "0.6em",
+    "--sk-footnote-offset-top": "-0.5em",
+    "--sk-glyph": "rgb(0,0,0)",
+    "--sk-glyph-gray": "rgb(29,29,31)",
+    "--sk-glyph-gray-alpha": "rgba(0,0,0,0.88)",
+    "--sk-glyph-gray-secondary": "rgb(110,110,115)",
+    "--sk-glyph-gray-secondary-alpha": "rgba(0,0,0,0.56)",
+    "--sk-glyph-gray-secondary-alt": "rgb(66,66,69)",
+    "--sk-glyph-gray-secondary-alt-alpha": "rgba(0,0,0,0.72)",
+    "--sk-glyph-gray-tertiary": "rgb(134,134,139)",
+    "--sk-glyph-gray-tertiary-alpha": "rgba(0,0,0,0.48)",
+    "--sk-glyph-blue": "rgb(0,102,204)",
+    "--sk-glyph-orange": "rgb(182,68,0)",
+    "--sk-glyph-green": "rgb(0,128,9)",
+    "--sk-glyph-red": "rgb(227,0,0)",
+    "--sk-fill": "rgb(255,255,255)",
+    "--sk-fill-secondary": "rgb(250,250,252)",
+    "--sk-fill-tertiary": "rgb(245,245,247)",
+    "--sk-fill-gray": "rgb(29,29,31)",
+    "--sk-fill-gray-alpha": "rgba(0,0,0,0.88)",
+    "--sk-fill-gray-secondary": "rgb(134,134,139)",
+    "--sk-fill-gray-secondary-alpha": "rgba(0,0,0,0.48)",
+    "--sk-fill-gray-tertiary": "rgb(210,210,215)",
+    "--sk-fill-gray-tertiary-alpha": "rgba(0,0,0,0.16)",
+    "--sk-fill-gray-quaternary": "rgb(232,232,237)",
+    "--sk-fill-gray-quaternary-alpha": "rgba(0,0,0,0.08)",
+    "--sk-fill-blue": "rgb(0,113,227)",
+    "--sk-fill-orange": "rgb(245,99,0)",
+    "--sk-fill-orange-secondary": "rgb(255,249,244)",
+    "--sk-fill-green": "rgb(3,161,14)",
+    "--sk-fill-green-secondary": "rgb(245,255,246)",
+    "--sk-fill-red": "rgb(227,0,0)",
+    "--sk-fill-red-secondary": "rgb(255,242,244)",
+    "--sk-fill-yellow": "rgb(255,224,69)",
+    "--sk-fill-yellow-secondary": "rgb(255,254,242)",
+    "--sk-productred": "rgb(175,30,45)",
+    "--sk-enviro-green": "rgb(0,217,89)",
+    "--sk-enviro-neutral": "rgb(232,232,237)",
+    "--sk-footnote-reduced-font-size": "0.45em",
+    "--sk-footnote-reduced-offset-top": "-0.86em",
+    "--sticky-paddlenav-container-height": "104px",
+    "--global-section-background-color-alt": "rgb(245,245,247)",
+    "--global-section-background-color-alt-dark": "rgb(29,29,31)",
+    "--global-section-padding": "160px",
+    "--global-section-aap-padding": "216px",
+    "--global-nav-collective-height": "var(--r-globalnav-height,0px)",
+    "--aap-pv-beat-color": "rgb(232 232 237/0.72)",
+    "--aap-pv-beat-color-hover": "rgb(232 232 237/0.92)",
+    "--app-pv-intro-beat": "rgb(232 232 237)",
+    "--app-pv-icon-fill": "#1d1d1f",
+    "--app-pv-background-transition-duration": "250ms",
+    "--colornav-border-color": "conic-gradient(from 270deg,rgba(0,0,0,0.08) 0deg,rgba(0,0,0,0.48) 64.8deg,rgba(0,0,0,0.48) 115.2deg,rgba(0,0,0,0.08) 180deg,rgba(0,0,0,0) 208.8deg,rgba(0,0,0,0) 331.2deg,rgba(0,0,0,0.08) 360deg)",
+    "--global-content-max-width-hero": "1680px",
+    "--global-content-max-width": "1260px",
+    "--global-scrollbar-width": "0px",
+    "--product-viewer-loader-background-color": "rgba(255,255,255,.1)",
+    "--product-viewer-loader-progress-background-color": "rgba(134,134,139,.4)",
+    "--product-viewer-loader-progress-indicator-background-color": "#000",
+    "--product-viewer-loader-preview-background-color": "#fff",
+    "--product-viewer-fallback-slide-bg-color": "#fff",
+    "--product-viewer-height": "760px",
+    "--product-viewer-hit-area-width": "100%",
+    "--product-viewer-hit-area-height": "100%",
+    "--product-viewer-hit-area-border-radius": "0",
+    "--product-viewer-hit-area-offset-x": "0",
+    "--product-viewer-hit-area-offset-y": "0",
+    "--product-viewer-device-height": "510px",
+    "--product-viewer-ref-border-radius": "28px",
+    "--product-viewer-canvas-offset": "0",
+    "--product-viewer-entice-trigger-position": "80vh"
+  },
+  "fonts": [
+    [
+      "SF Pro Text",
+      524
+    ],
+    [
+      "SF Pro Display",
+      205
+    ]
+  ],
+  "typeStyles": [
+    [
+      "a | 12px/16.0005px | w600 | ls -0.12px | none",
+      147
+    ],
+    [
+      "a | 12px/16.0005px | w400 | ls -0.12px | none",
+      117
+    ],
+    [
+      "a | 24px/28px | w600 | ls 0.216px | none",
+      76
+    ],
+    [
+      "h2 | 12px/16.0005px | w400 | ls -0.12px | none",
+      34
+    ],
+    [
+      "li | 12px/16.0005px | w400 | ls -0.12px | none",
+      30
+    ],
+    [
+      "p | 12px/16.0005px | w400 | ls -0.12px | none",
+      23
+    ],
+    [
+      "span | 17px/21.0012px | w600 | ls -0.374px | none",
+      20
+    ],
+    [
+      "span | 12px/16.0005px | w600 | ls -0.12px | none",
+      17
+    ],
+    [
+      "strong | 17px/25px | w600 | ls -0.374px | none",
+      14
+    ],
+    [
+      "p | 28px/32px | w600 | ls 0.196px | none",
+      13
+    ],
+    [
+      "span | 12px/12px | w400 | ls -0.12px | none",
+      11
+    ],
+    [
+      "a | 24px/32.0019px | w600 | ls 0.216px | none",
+      10
+    ],
+    [
+      "span | 12px/16.0005px | w400 | ls -0.12px | none",
+      9
+    ],
+    [
+      "a | 28px/32px | w600 | ls 0.196px | none",
+      8
+    ],
+    [
+      "p | 17px/25px | w400 | ls -0.374px | none",
+      8
+    ],
+    [
+      "span | 19px/23px | w600 | ls 0.228px | none",
+      8
+    ],
+    [
+      "p | 17px/25px | w600 | ls -0.374px | none",
+      8
+    ],
+    [
+      "p | 17px/21.0012px | w400 | ls -0.374px | none",
+      8
+    ],
+    [
+      "h2 | 56px/60px | w600 | ls -0.28px | none",
+      7
+    ],
+    [
+      "h2 | 28px/32px | w600 | ls 0.196px | none",
+      7
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(51, 51, 54)",
+      242
+    ],
+    [
+      "rgb(29, 29, 31)",
+      158
+    ],
+    [
+      "rgb(110, 110, 115)",
+      102
+    ],
+    [
+      "rgba(0, 0, 0, 0.72)",
+      92
+    ],
+    [
+      "rgba(0, 0, 0, 0.56)",
+      47
+    ],
+    [
+      "rgba(0, 0, 0, 0.88)",
+      26
+    ],
+    [
+      "rgb(0, 102, 204)",
+      20
+    ],
+    [
+      "rgba(0, 0, 0, 0.8)",
+      12
+    ]
+  ],
+  "backgrounds": [
+    [
+      "rgb(255, 255, 255)",
+      36
+    ],
+    [
+      "rgb(245, 245, 247)",
+      23
+    ],
+    [
+      "rgba(210, 210, 215, 0.64)",
+      13
+    ],
+    [
+      "rgb(29, 29, 31)",
+      9
+    ],
+    [
+      "rgb(232, 232, 237)",
+      6
+    ],
+    [
+      "rgba(29, 29, 31, 0.6)",
+      6
+    ],
+    [
+      "rgba(232, 232, 237, 0.72)",
+      6
+    ],
+    [
+      "rgba(66, 66, 69, 0.72)",
+      4
+    ]
+  ],
+  "spacing": [
+    [
+      "7px",
+      369
+    ],
+    [
+      "11px",
+      232
+    ],
+    [
+      "-6px",
+      227
+    ],
+    [
+      "-4px",
+      177
+    ],
+    [
+      "4px",
+      168
+    ],
+    [
+      "9.6px",
+      102
+    ],
+    [
+      "9px",
+      89
+    ],
+    [
+      "28px",
+      61
+    ],
+    [
+      "40px",
+      35
+    ],
+    [
+      "8px",
+      33
+    ],
+    [
+      "10px",
+      29
+    ],
+    [
+      "13.6px",
+      29
+    ],
+    [
+      "14px",
+      26
+    ],
+    [
+      "6px",
+      25
+    ],
+    [
+      "32px",
+      25
+    ],
+    [
+      "20px",
+      25
+    ]
+  ],
+  "radii": [
+    [
+      "28px",
+      71
+    ],
+    [
+      "50%",
+      15
+    ],
+    [
+      "36px",
+      10
+    ],
+    [
+      "10px",
+      7
+    ],
+    [
+      "999px",
+      6
+    ],
+    [
+      "5px",
+      5
+    ]
+  ],
+  "transitions": [
+    [
+      "color 0.32s cubic-bezier(0.4, 0, 0.6, 1)",
+      236
+    ],
+    [
+      "opacity, transform 0.24s ease",
+      114
+    ],
+    [
+      "opacity, transform 0.32s ease",
+      32
+    ],
+    [
+      "opacity, transform 0.18s ease",
+      25
+    ],
+    [
+      "opacity, transform 0.22s ease",
+      24
+    ],
+    [
+      "opacity, transform 0.2s ease",
+      24
+    ],
+    [
+      "opacity, transform 0.16s ease",
+      22
+    ],
+    [
+      "background-color 0.25s linear",
+      12
+    ]
+  ],
+  "maxWidths": [
+    [
+      "25%",
+      23
+    ],
+    [
+      "100%",
+      21
+    ],
+    [
+      "1260px",
+      19
+    ],
+    [
+      "1024px",
+      14
+    ],
+    [
+      "50%",
+      14
+    ]
+  ],
+  "libs": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "canvases": 0,
+    "framer": false,
+    "webflow": false,
+    "scripts": []
+  },
+  "sections": [
+    {
+      "tag": "section",
+      "cls": "ribbon-ase-2026 airpods-pro-page",
+      "height": 52
+    },
+    {
+      "tag": "section",
+      "cls": "section section-welcome  no-pad section-",
+      "height": 900
+    },
+    {
+      "tag": "section",
+      "cls": "section section-highlights staggered-sta",
+      "height": 1226
+    },
+    {
+      "tag": "section",
+      "cls": "section section-product-viewer no-pad-to",
+      "height": 1060
+    },
+    {
+      "tag": "section",
+      "cls": "section section-product-stories no-pad-t",
+      "height": 17834
+    },
+    {
+      "tag": "section",
+      "cls": "section section-noise-control no-pad-top",
+      "height": 3006
+    },
+    {
+      "tag": "section",
+      "cls": "section section-audio-performance backgr",
+      "height": 2854
+    },
+    {
+      "tag": "section",
+      "cls": "section section-personalized-listening n",
+      "height": 2500
+    },
+    {
+      "tag": "section",
+      "cls": "section section-fitness background-alt n",
+      "height": 2818
+    },
+    {
+      "tag": "section",
+      "cls": "section section-hearing-health backgroun",
+      "height": 2669
+    },
+    {
+      "tag": "section",
+      "cls": "section section-magical background-alt n",
+      "height": 1748
+    },
+    {
+      "tag": "section",
+      "cls": "section section-battery background-alt n",
+      "height": 2239
+    },
+    {
+      "tag": "section",
+      "cls": "section section-incentive background-alt",
+      "height": 831
+    },
+    {
+      "tag": "section",
+      "cls": "section section-contrast background-alt ",
+      "height": 2584
+    },
+    {
+      "tag": "section",
+      "cls": "section section-environment background-a",
+      "height": 764
+    },
+    {
+      "tag": "section",
+      "cls": "section section-values background-alt no",
+      "height": 637
+    },
+    {
+      "tag": "section",
+      "cls": "section section-index staggered-start",
+      "height": 694
+    },
+    {
+      "tag": "section",
+      "cls": "ac-gf-sosumi",
+      "height": 1856
+    },
+    {
+      "tag": "section",
+      "cls": "ac-gf-footer",
+      "height": 126
+    }
+  ]
+}

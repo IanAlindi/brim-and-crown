@@ -1,0 +1,55 @@
+{
+  "slug": "lando-norris",
+  "url": "https://landonorris.com/",
+  "captured": "2026-11-25T07:28:14.081Z",
+  "notes": [],
+  "consent_desktop": "none",
+  "title": "McLaren Formula 1 Driver — Lando Norris",
+  "final_url": "https://landonorris.com/",
+  "text_sample": "Store\nSTORE\nGo to home\nLANDO NORRIS\n2025 MCLAREN FORMULA 1 DRIVER\nNext Race\nNEXT RACE\nLusail\nLUSAIL\ngp\nGP\nmclaren f1 since 2019\nMCLAREN F1\nSINCE 2019\nMessage from lando\nMESSAGE FROM LANDO\nmclaren f1 since 2019\nMCLAREN F1 SINCE 2019\nRedefining limits, fighting for wins, bringing it all in all ways. D",
+  "doc_height_initial": 13577,
+  "scroll": [
+    {
+      "step": 1,
+      "scrollY": 1270
+    },
+    {
+      "step": 2,
+      "scrollY": 2540
+    },
+    {
+      "step": 3,
+      "scrollY": 3810
+    },
+    {
+      "step": 4,
+      "scrollY": 5080
+    },
+    {
+      "step": 5,
+      "scrollY": 6350
+    },
+    {
+      "step": 6,
+      "scrollY": 7620
+    },
+    {
+      "step": 7,
+      "scrollY": 8890
+    },
+    {
+      "step": 8,
+      "scrollY": 10160
+    },
+    {
+      "step": 9,
+      "scrollY": 11430
+    },
+    {
+      "step": 10,
+      "scrollY": 12677
+    }
+  ],
+  "doc_height_final": 13577,
+  "consent_mobile": "none"
+}

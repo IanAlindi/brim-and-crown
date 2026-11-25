@@ -1,0 +1,134 @@
+{
+  "viewport": "390x844",
+  "cssVars": {},
+  "fonts": [
+    [
+      "jws",
+      17
+    ],
+    [
+      "TNY",
+      2
+    ]
+  ],
+  "typeStyles": [
+    [
+      "a | 11.9167px/11.9167px | w400 | ls normal | none",
+      7
+    ],
+    [
+      "p | 11.9167px/11.9167px | w400 | ls normal | none",
+      3
+    ],
+    [
+      "h2 | 11.9167px/11.9167px | w400 | ls normal | none",
+      3
+    ],
+    [
+      "a | 9.75px/9.75px | w400 | ls normal | none",
+      2
+    ],
+    [
+      "div | 9.75px/9.75px | w400 | ls normal | none",
+      2
+    ],
+    [
+      "a | 46.0417px/40.5167px | w400 | ls -0.920834px | none",
+      1
+    ],
+    [
+      "h1 | 253.5px/189.365px | w400 | ls -5.8305px | none",
+      1
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(186, 196, 184)",
+      19
+    ]
+  ],
+  "backgrounds": [],
+  "spacing": [
+    [
+      "21.6667px",
+      16
+    ],
+    [
+      "10.8333px",
+      14
+    ],
+    [
+      "28.1667px",
+      6
+    ],
+    [
+      "32.5px",
+      4
+    ],
+    [
+      "81.25px",
+      3
+    ],
+    [
+      "43.3333px",
+      2
+    ],
+    [
+      "1.73332px",
+      1
+    ],
+    [
+      "16.25px",
+      1
+    ],
+    [
+      "-10.8333px",
+      1
+    ],
+    [
+      "86.6667px",
+      1
+    ]
+  ],
+  "radii": [],
+  "transitions": [],
+  "maxWidths": [],
+  "libs": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "canvases": 0,
+    "framer": false,
+    "webflow": false,
+    "scripts": []
+  },
+  "sections": [
+    {
+      "tag": "div",
+      "cls": "",
+      "height": 0
+    },
+    {
+      "tag": "div",
+      "cls": "",
+      "height": 1415
+    },
+    {
+      "tag": "section",
+      "cls": "mtl",
+      "height": 269
+    },
+    {
+      "tag": "section",
+      "cls": "mtl",
+      "height": 116
+    },
+    {
+      "tag": "section",
+      "cls": "mtl",
+      "height": 68
+    }
+  ]
+}

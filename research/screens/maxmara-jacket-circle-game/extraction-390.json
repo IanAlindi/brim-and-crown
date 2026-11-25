@@ -1,0 +1,111 @@
+{
+  "viewport": "390x844",
+  "cssVars": {
+    "--col-numb": "15",
+    "--grid-val": "calc(100/var(--col-numb))"
+  },
+  "fonts": [
+    [
+      "Libre Baskerville",
+      177
+    ]
+  ],
+  "typeStyles": [
+    [
+      "div | 18.72px/27.0399px | w400 | ls normal | none",
+      152
+    ],
+    [
+      "div | 36.4px/36.4px | w400 | ls normal | none",
+      22
+    ],
+    [
+      "span | 12.48px/12.48px | w700 | ls normal | none",
+      1
+    ],
+    [
+      "div | 12.48px/14.56px | w700 | ls normal | none",
+      1
+    ],
+    [
+      "p | 14.56px/18.7199px | w400 | ls normal | none",
+      1
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(104, 20, 43)",
+      176
+    ],
+    [
+      "rgb(141, 59, 68)",
+      1
+    ]
+  ],
+  "backgrounds": [
+    [
+      "rgb(212, 80, 84)",
+      1
+    ],
+    [
+      "rgb(255, 0, 0)",
+      1
+    ]
+  ],
+  "spacing": [
+    [
+      "6.5px",
+      4
+    ],
+    [
+      "13px",
+      2
+    ],
+    [
+      "26px",
+      2
+    ],
+    [
+      "1px",
+      2
+    ],
+    [
+      "52px",
+      1
+    ],
+    [
+      "39px",
+      1
+    ],
+    [
+      "6px",
+      1
+    ]
+  ],
+  "radii": [],
+  "transitions": [
+    [
+      "transform, opacity 0.75s, 0.75s cubic-bezier(0.215, 0.61, 0.355, 1), cubic-bezier(0.215, 0.61, 0.355, 1)",
+      1
+    ]
+  ],
+  "maxWidths": [],
+  "libs": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "canvases": 1,
+    "framer": false,
+    "webflow": false,
+    "scripts": []
+  },
+  "sections": [
+    {
+      "tag": "div",
+      "cls": "",
+      "height": 0
+    }
+  ]
+}

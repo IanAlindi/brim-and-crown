@@ -1,0 +1,424 @@
+{
+  "viewport": "390x844",
+  "cssVars": {
+    "--color--dark-green": "#282c20",
+    "--color--white": "#f4f4ed",
+    "--padding--container": "1.25rem",
+    "--gap": "1.25rem",
+    "--on-t-nav-spacer": "5.375rem",
+    "--color--black": "#111112",
+    "--text--h1": "4rem",
+    "--padding--xlarge": "5rem",
+    "--padding--med": "3rem",
+    "--gap--med<deleted|variable-196f1660-85b7-2eda-5ec8-e43ca0f5032d>": "2rem",
+    "--color--lime-off": "#b2c73a",
+    "--color--lime": "#d2ff00",
+    "--color--green-off-white-1": "#dde1d2",
+    "--color--lime-zero": "#d2ff0000",
+    "--text--btn-primary": "1rem",
+    "--text--btn-nav": "1.25rem",
+    "--text--btn-footer": "1.875rem",
+    "--color--green-off-white-2": "#b4b8a5",
+    "--color--dark-green-tint-2": "#535450",
+    "--color--grey-on-track": "#b9bbad",
+    "--text--impact": "7.9375rem",
+    "--grid-spacer": "31.51vh",
+    "--color--dark-green-tint-1": "#3b3c38",
+    "--padding--small": "2rem",
+    "--color--grey-1": "#ebeee0",
+    "--color--green-light": "#ebeee0",
+    "--text--h2": "4.5rem",
+    "--text--h3": "2rem",
+    "--text--h4": "1.5rem",
+    "--text--h5": "1.2rem",
+    "--text--h6": "1rem",
+    "--padding--mini": "1rem",
+    "--padding--large": "4rem",
+    "--radius--small": "1rem",
+    "--radius--med": "3rem",
+    "--radius--large": "6.25rem",
+    "--vh": "1vh",
+    "--max-vh": "100vh",
+    "--grid-col": "25.4375rem",
+    "--oval-side-offset": "3rem",
+    "--poduim-offset": "-17.5rem",
+    "--text--reg": "1.6rem",
+    "--text--med": "2.76rem",
+    "--text--btn-tertiary": ".875px",
+    "--text--eyebrow": ".578125rem",
+    "--color--cream": "#efefe5",
+    "--color--grey-2": "#c8cbbd",
+    "--color--orange": "#ff6b00",
+    "--cubic-default": "cubic-bezier(0.65, 0.05, 0, 1)",
+    "--duration-default": "0.75s",
+    "--animation-default": "var(--duration-default) var(--cubic-default)",
+    "--section-padding": "calc(3.5rem + (var(--gap) * 2))",
+    "--container-padding": "2rem",
+    "--nav-height": "calc(3.75rem (var(--gap) * 2))",
+    "--min-width": "992px",
+    "--max-width": "1920px",
+    "--design-width": "1728",
+    "--design-unit": "16",
+    "--scale-factor": "1",
+    "--fluid-container": "clamp(var(--min-width), 100vw, var(--max-width))",
+    "--fluid-font": "calc(var(--fluid-container) / var(--design-width) * var(--design-unit) * var(--scale-factor))"
+  },
+  "fonts": [
+    [
+      "Mona Sans Variable",
+      331
+    ],
+    [
+      "Brier",
+      32
+    ]
+  ],
+  "typeStyles": [
+    [
+      "span | 10.8333px/10.8333px | w800 | ls normal | uppercase",
+      69
+    ],
+    [
+      "span | 17.3333px/17.3333px | w800 | ls normal | uppercase",
+      55
+    ],
+    [
+      "span | 8.66667px/8.66667px | w400 | ls normal | uppercase",
+      45
+    ],
+    [
+      "div | 14px/20px | w400 | ls normal | none",
+      37
+    ],
+    [
+      "span | 14.0833px/17.6042px | w400 | ls -0.135417px | none",
+      27
+    ],
+    [
+      "span | 13.5417px/13.5417px | w800 | ls normal | uppercase",
+      16
+    ],
+    [
+      "h3 | 9.75px/9.75px | w600 | ls normal | none",
+      16
+    ],
+    [
+      "div | 9.75px/9.75px | w700 | ls normal | none",
+      16
+    ],
+    [
+      "span | 16.25px/15.275px | w400 | ls 0.541667px | none",
+      11
+    ],
+    [
+      "h2 | 32px/36px | w700 | ls normal | uppercase",
+      9
+    ],
+    [
+      "span | 37.9167px/34.125px | w400 | ls -0.677083px | uppercase",
+      7
+    ],
+    [
+      "p | 13.5417px/16.9271px | w400 | ls normal | none",
+      5
+    ],
+    [
+      "span | 28.1667px/24.9557px | w700 | ls -1.35417px | uppercase",
+      5
+    ],
+    [
+      "div | 8.66667px/8.66667px | w400 | ls normal | uppercase",
+      4
+    ],
+    [
+      "span | 39px/33.384px | w700 | ls -1.35417px | uppercase",
+      4
+    ],
+    [
+      "strong | 14px/20px | w700 | ls normal | none",
+      3
+    ],
+    [
+      "strong | 37.9167px/31.4708px | w700 | ls -2.03125px | uppercase",
+      3
+    ],
+    [
+      "span | 18.4167px/19.1533px | w400 | ls 0.541667px | none",
+      3
+    ],
+    [
+      "span | 14px/20px | w400 | ls normal | none",
+      2
+    ],
+    [
+      "span | 43.3333px/35.1px | w700 | ls -1.08333px | uppercase",
+      2
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(40, 44, 32)",
+      119
+    ],
+    [
+      "rgb(244, 244, 237)",
+      108
+    ],
+    [
+      "rgb(17, 17, 18)",
+      42
+    ],
+    [
+      "rgb(210, 255, 0)",
+      29
+    ],
+    [
+      "rgb(221, 225, 210)",
+      17
+    ],
+    [
+      "rgb(83, 84, 80)",
+      16
+    ],
+    [
+      "rgb(180, 184, 165)",
+      15
+    ],
+    [
+      "rgb(178, 199, 58)",
+      9
+    ]
+  ],
+  "backgrounds": [
+    [
+      "rgb(210, 255, 0)",
+      8
+    ],
+    [
+      "rgb(0, 0, 0)",
+      7
+    ],
+    [
+      "rgb(17, 17, 18)",
+      2
+    ],
+    [
+      "rgb(244, 244, 237)",
+      1
+    ],
+    [
+      "rgb(40, 44, 32)",
+      1
+    ]
+  ],
+  "spacing": [
+    [
+      "13.5417px",
+      67
+    ],
+    [
+      "6.77083px",
+      49
+    ],
+    [
+      "3.38542px",
+      32
+    ],
+    [
+      "27.0833px",
+      19
+    ],
+    [
+      "32.5px",
+      12
+    ],
+    [
+      "10.8333px",
+      9
+    ],
+    [
+      "40.625px",
+      5
+    ],
+    [
+      "-75.8333px",
+      5
+    ],
+    [
+      "2.70833px",
+      4
+    ],
+    [
+      "54.1667px",
+      3
+    ],
+    [
+      "130px",
+      2
+    ],
+    [
+      "20.3125px",
+      2
+    ],
+    [
+      "21.6667px",
+      2
+    ],
+    [
+      "108.333px",
+      1
+    ],
+    [
+      "65px",
+      1
+    ],
+    [
+      "-56.3333px",
+      1
+    ]
+  ],
+  "radii": [
+    [
+      "35.926px",
+      7
+    ],
+    [
+      "5.85px",
+      6
+    ],
+    [
+      "8.01667px",
+      1
+    ],
+    [
+      "8.125px",
+      1
+    ]
+  ],
+  "transitions": [
+    [
+      "opacity 0.75s cubic-bezier(0.65, 0.05, 0, 1)",
+      16
+    ],
+    [
+      "transform 0.75s cubic-bezier(0.65, 0.05, 0, 1)",
+      16
+    ],
+    [
+      "clip-path, transform 0.75s, 0.75s cubic-bezier(0.65, 0.05, 0, 1), cubic-bezier(0.65, 0.05, 0, 1)",
+      16
+    ],
+    [
+      "opacity 0.1s ease-in-out",
+      4
+    ],
+    [
+      "border-color, background-color 0.75s, 0.75s cubic-bezier(0.65, 0.05, 0, 1), cubic-bezier(0.65, 0.05, 0, 1)",
+      1
+    ],
+    [
+      "color 0.75s cubic-bezier(0.65, 0.05, 0, 1)",
+      1
+    ]
+  ],
+  "maxWidths": [
+    [
+      "100%",
+      72
+    ],
+    [
+      "130px",
+      16
+    ],
+    [
+      "390px",
+      8
+    ],
+    [
+      "216.667px",
+      2
+    ],
+    [
+      "80%",
+      1
+    ]
+  ],
+  "libs": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotive": false,
+    "three": false,
+    "canvases": 21,
+    "framer": false,
+    "webflow": true,
+    "scripts": []
+  },
+  "sections": [
+    {
+      "tag": "div",
+      "cls": "taxi-w",
+      "height": 10079
+    },
+    {
+      "tag": "section",
+      "cls": "s home-hero",
+      "height": 844
+    },
+    {
+      "tag": "section",
+      "cls": "s home-marquee",
+      "height": 844
+    },
+    {
+      "tag": "section",
+      "cls": "s",
+      "height": 523
+    },
+    {
+      "tag": "section",
+      "cls": "s is-horizontal-track",
+      "height": 1892
+    },
+    {
+      "tag": "section",
+      "cls": "s is-otot-home",
+      "height": 844
+    },
+    {
+      "tag": "section",
+      "cls": "s is-otot-end",
+      "height": 506
+    },
+    {
+      "tag": "section",
+      "cls": "s home-helmets",
+      "height": 1749
+    },
+    {
+      "tag": "section",
+      "cls": "s",
+      "height": 380
+    },
+    {
+      "tag": "section",
+      "cls": "s is-lando-exe",
+      "height": 526
+    },
+    {
+      "tag": "section",
+      "cls": "s is-home-collabs",
+      "height": 430
+    },
+    {
+      "tag": "section",
+      "cls": "s is-callout-socials",
+      "height": 743
+    },
+    {
+      "tag": "section",
+      "cls": "s is-footer",
+      "height": 797
+    }
+  ]
+}

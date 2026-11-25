@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brim &amp; Crown style tile</title>
+<!-- Phase 0 style tile: static and unanimated. Fonts load from Google Fonts here; Phase 1 self-hosts them. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&family=Newsreader:opsz,wght@6..72,200..800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    /* achromatic room */
+    --paper: oklch(0.885 0.004 250);      /* #d7d9dc */
+    --paper-deep: oklch(0.835 0.005 250); /* #c6c9cc */
+    --ink: oklch(0.195 0.008 260);        /* #131519 */
+    --ink-soft: oklch(0.43 0.008 260);    /* #4d5054 */
+    --night: oklch(0.175 0.010 260);      /* #0e1115 */
+    --night-ink: oklch(0.93 0.004 250);   /* #e6e8ea */
+    --night-soft: oklch(0.72 0.006 250);  /* #a2a5a8 */
+    --hairline: color-mix(in oklch, var(--ink) 18%, transparent);
+
+    /* per-hat seeds */
+    --clay-swatch: #bd5833; --clay-tint: #f4d7cd; --clay-deep: #472215; --clay-ink: #1e130f; --clay-soft: #5a4c48;
+    --jacaranda-swatch: #9c84c7; --jacaranda-tint: #e1d9f2; --jacaranda-deep: #332647; --jacaranda-ink: #17141e; --jacaranda-soft: #514d59;
+
+    /* current focus (the tile shows Clay) */
+    --deep: var(--clay-deep);
+
+    --display: "Mona Sans", sans-serif;
+    --serif: "Newsreader", serif;
+    --margin: 5vw;
+    --gutter: 24px;
+
+    --step-hero: clamp(3rem, 1.95rem + 5.05vw, 7rem);
+    --step-title: clamp(2rem, 1.2rem + 4.5vw, 5.5rem);
+    --step-manifesto: clamp(1.6rem, 1.1rem + 2.38vw, 3.6rem);
+    --step-placard: clamp(1.375rem, 1.2rem + 0.4vw, 1.75rem);
+    --step-body: clamp(1rem, 0.95rem + 0.2vw, 1.125rem);
+    --step-label: clamp(0.6875rem, 0.66rem + 0.1vw, 0.75rem);
+  }
+
+  * { box-sizing: border-box; margin: 0; }
+  html { background: var(--paper); }
+  body {
+    position: relative;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--display);
+    font-stretch: 100%;
+    font-weight: 460;
+    font-size: var(--step-body);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  /* grain: static noise, 5%, no blend mode (DESIGN decision 6) */
+  body::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .05;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='256' height='256'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+
+  .label {
+    font-size: var(--step-label); font-weight: 560; letter-spacing: .08em; text-transform: uppercase; line-height: 1.3;
+  }
+  .wrap { padding: 0 var(--margin); }
+  .grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); }
+  section.block { padding: 128px 0 0; }
+  .block-head { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid var(--hairline); padding-top: 12px; margin-bottom: 48px; color: var(--ink-soft); }
+  .link { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; text-decoration-color: color-mix(in oklch, currentColor 45%, transparent); font-weight: 520; }
+  .tnum { font-variant-numeric: tabular-nums; }
+
+  /* ---------- hero fit test (landed state, Clay room) ---------- */
+  .hero { background: var(--clay-tint); color: var(--clay-ink); }
+  .nav { display: flex; justify-content: space-between; align-items: center; height: 80px; }
+  .wordmark { font-weight: 720; font-stretch: 104%; font-size: 20px; letter-spacing: .02em; }
+  .nav ul { display: flex; gap: 32px; list-style: none; padding: 0; font-size: 15px; font-weight: 500; }
+  .hero-desktop { position: relative; aspect-ratio: 1440 / 820; margin: 0 calc(-1 * var(--margin)); }
+  .hero-desktop > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .hero-headline { font-family: var(--display); font-weight: 700; font-stretch: 104%; letter-spacing: -0.02em; fill: var(--clay-ink); }
+  .hero-sub { position: absolute; left: var(--margin); bottom: 7%; max-width: 30ch; font-family: var(--serif); font-size: 19px; line-height: 1.35; }
+  .hero-sub .sw { color: var(--clay-soft); display: block; margin-top: 6px; }
+  .hero-actions { position: absolute; right: var(--margin); bottom: 7%; display: flex; gap: 32px; font-size: 16px; }
+  .hero-mobile { display: none; }
+  .callout-text { font-family: var(--display); font-size: 12px; font-weight: 560; letter-spacing: .08em; fill: var(--clay-deep); }
+
+  /* ---------- paper and ink ---------- */
+  .chips { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--gutter); }
+  .chip .sw { height: 120px; border: 1px solid var(--hairline); }
+  .chip p { margin-top: 10px; font-size: 13px; line-height: 1.45; color: var(--ink-soft); }
+  .chip p b { display: block; color: var(--ink); font-weight: 560; font-size: 14px; }
+
+  /* ---------- type ---------- */
+  .type-row { display: grid; grid-template-columns: 200px 1fr; gap: var(--gutter); align-items: baseline; padding: 20px 0; border-top: 1px solid var(--hairline); }
+  .type-row .label { color: var(--ink-soft); }
+  .d-entry { font-size: var(--step-hero); line-height: .9; font-weight: 800; font-stretch: 75%; }
+  .d-rest { font-size: var(--step-hero); line-height: .9; font-weight: 700; font-stretch: 104%; letter-spacing: -0.02em; }
+  .d-title { font-size: var(--step-title); line-height: .95; font-weight: 700; font-stretch: 104%; letter-spacing: -0.02em; }
+  .d-manifesto { font-size: var(--step-manifesto); line-height: 1.08; font-weight: 560; letter-spacing: -0.015em; max-width: 22ch; }
+  .d-body { max-width: 62ch; }
+  .p-name { font-family: var(--serif); font-size: var(--step-placard); font-weight: 420; line-height: 1.2; }
+  .p-meaning { font-family: var(--serif); font-size: 18px; font-weight: 380; color: var(--ink-soft); }
+  .p-caption { font-family: var(--serif); font-size: 14px; color: var(--ink-soft); }
+  .pair { display: flex; gap: 48px; align-items: baseline; flex-wrap: wrap; }
+  .pair small { display: block; margin-top: 8px; }
+
+  /* ---------- placard + callout ---------- */
+  .drawing { grid-column: 1 / span 7; }
+  .drawing svg { width: 100%; height: auto; display: block; }
+  .placard { grid-column: 9 / span 4; background: var(--paper-deep); padding: 32px; align-self: start; }
+  .placard .p-name { font-size: 28px; }
+  .placard hr { border: 0; border-top: 1px solid var(--hairline); margin: 20px 0; }
+  .placard dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; font-size: 14px; color: var(--ink-soft); }
+  .placard dt { color: var(--deep); }
+  .placard dd { color: var(--ink); }
+  .price { font-size: 20px; font-weight: 560; margin-top: 20px; }
+  .swatches { display: flex; gap: 12px; margin-top: 16px; align-items: center; font-size: 13px; color: var(--ink-soft); }
+  .dot { width: 18px; height: 18px; border-radius: 999px; box-shadow: 0 0 0 1px var(--ink) inset; display: inline-block; vertical-align: middle; }
+  .sizes { display: flex; gap: 8px; margin-top: 20px; }
+  .size { width: 48px; height: 44px; display: grid; place-items: center; border: 1px solid color-mix(in oklch, var(--ink) 35%, transparent); font-size: 15px; font-weight: 520; }
+  .size.on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .size.focus { outline: 2px solid var(--deep); outline-offset: 3px; }
+  .actions { display: flex; flex-direction: column; gap: 10px; margin-top: 24px; font-size: 15px; }
+  .actions .primary { background: var(--ink); color: var(--paper); padding: 14px 18px; font-weight: 560; display: flex; justify-content: space-between; }
+
+  /* ---------- stitch ---------- */
+  .stitch svg { width: 100%; height: auto; display: block; }
+
+  /* ---------- rooms ---------- */
+  .rooms { display: grid; grid-template-columns: 1fr 1fr; }
+  .room { padding: 64px var(--margin) 56px; min-height: 560px; display: flex; flex-direction: column; justify-content: space-between; }
+  .room.clay { background: var(--clay-tint); color: var(--clay-ink); --deep: var(--clay-deep); --soft: var(--clay-soft); }
+  .room.jacaranda { background: var(--jacaranda-tint); color: var(--jacaranda-ink); --deep: var(--jacaranda-deep); --soft: var(--jacaranda-soft); }
+  .room .label { color: var(--deep); }
+  .room h3 { font-size: clamp(2rem, 1.2rem + 2.6vw, 3.6rem); line-height: .95; font-weight: 700; font-stretch: 104%; letter-spacing: -0.02em; max-width: 12ch; margin-top: 20px; }
+  .room .line { font-family: var(--serif); font-size: 24px; line-height: 1.3; max-width: 22ch; margin-top: 24px; }
+  .room .meta { color: var(--soft); font-size: 15px; margin-top: 10px; }
+  .room .foot { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-top: 48px; }
+  .room .focusdemo { outline: 2px solid var(--deep); outline-offset: 4px; }
+  .room table { font-size: 12px; border-collapse: collapse; color: var(--soft); }
+  .room td { padding: 2px 12px 2px 0; }
+  .room td:first-child { color: var(--deep); font-weight: 560; letter-spacing: .06em; text-transform: uppercase; font-size: 11px; }
+  .bleed { display: grid; grid-template-columns: repeat(10, 1fr); }
+  .bleed div { height: 72px; }
+  .bleed-cap { display: grid; grid-template-columns: repeat(10, 1fr); font-size: 11px; color: var(--ink-soft); padding-top: 8px; }
+
+  /* ---------- night ---------- */
+  .night { background: var(--night); color: var(--night-ink); margin-top: 128px; padding: 96px var(--margin) 40px; }
+  .night .label { color: var(--night-soft); }
+  .night h3 { font-size: var(--step-title); line-height: .95; font-weight: 700; font-stretch: 104%; letter-spacing: -0.02em; }
+  .night .line { font-family: var(--serif); font-size: 22px; color: var(--night-soft); margin-top: 16px; max-width: 30ch; }
+  .newsletter { display: flex; gap: 24px; align-items: end; margin-top: 56px; max-width: 560px; }
+  .newsletter .field { flex: 1; border-bottom: 1px solid color-mix(in oklch, var(--night-ink) 45%, transparent); padding: 10px 0; color: var(--night-soft); }
+  .wordmark-big { width: 100%; height: auto; display: block; margin-top: 64px; }
+  .disclaimer { font-size: 13px; color: var(--night-soft); margin-top: 24px; display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+  .notes { font-size: 13px; color: var(--ink-soft); padding: 32px var(--margin) 48px; }
+
+  /* ---------- phone ---------- */
+  @media (max-width: 767px) {
+    :root { --margin: 20px; --gutter: 12px; }
+    section.block { padding-top: 96px; }
+    .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .nav ul { gap: 16px; font-size: 14px; }
+    .nav ul li:nth-child(2), .nav ul li:nth-child(3) { display: none; }
+    .hero-desktop { display: none; }
+    .hero-mobile { display: block; padding-bottom: 24px; }
+    .hero-mobile h1 { font-size: var(--step-hero); line-height: .9; font-weight: 700; font-stretch: 104%; letter-spacing: -0.02em; margin-top: 24px; }
+    .hero-mobile svg { width: calc(100% + 40px); margin: 8px -20px 0; display: block; }
+    .hero-mobile .sub { font-family: var(--serif); font-size: 18px; line-height: 1.35; margin-top: 8px; }
+    .hero-mobile .sub span { display: block; color: var(--clay-soft); margin-top: 4px; }
+    .hero-mobile .acts { margin-top: 24px; }
+    .hero-mobile .acts a { display: flex; justify-content: space-between; padding: 16px 0; border-top: 1px solid color-mix(in oklch, var(--clay-ink) 20%, transparent); color: inherit; text-decoration: none; font-weight: 520; }
+    .chips { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .type-row { grid-template-columns: 1fr; gap: 8px; }
+    .drawing, .placard { grid-column: 1 / -1; }
+    .placard { margin-top: 32px; padding: 24px; }
+    .rooms { grid-template-columns: 1fr; }
+    .room { min-height: 0; }
+    .bleed, .bleed-cap { grid-template-columns: repeat(5, 1fr); }
+    .bleed-cap span:nth-child(n+6), .bleed div:nth-child(n+6) { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.62" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="bustfade" maskUnits="userSpaceOnUse" x="0" y="0" width="1440" height="820">
+      <rect x="0" y="0" width="1440" height="820" fill="url(#fade)"/>
+    </mask>
+    <!-- Placeholder portrait (achromatic bust) wearing a drawn Clay cap. Stand-in for the real photograph. -->
+    <symbol id="bust" viewBox="0 0 1440 820">
+      <g mask="url(#bustfade)">
+        <path d="M392 820 C404 700 470 628 600 594 C640 584 668 570 672 548 L768 548 C772 570 800 584 840 594 C970 628 1036 700 1048 820 Z" fill="#83868b"/>
+        <path d="M672 470 L672 552 C700 572 740 572 768 552 L768 470 Z" fill="#8c8f94"/>
+        <ellipse cx="720" cy="392" rx="108" ry="134" fill="#9a9da1"/>
+        <ellipse cx="700" cy="410" rx="72" ry="104" fill="#a3a6aa" opacity=".7"/>
+        <ellipse cx="720" cy="352" rx="112" ry="14" fill="#62656a" opacity=".55"/>
+      </g>
+      <!-- cap: the only colour -->
+      <path d="M604 318 C604 236 652 196 720 196 C788 196 836 236 836 318 Z" fill="#bd5833"/>
+      <g fill="none" stroke="#472215" stroke-opacity=".38" stroke-width="1.3">
+        <path d="M720 199 C716 250 716 290 718 318"/>
+        <path d="M720 199 C672 214 640 260 634 318"/>
+        <path d="M720 199 C768 214 800 260 806 318"/>
+      </g>
+      <circle cx="720" cy="197" r="7" fill="#bd5833" stroke="#472215" stroke-opacity=".45"/>
+      <circle cx="668" cy="244" r="3.2" fill="#472215" fill-opacity=".6"/>
+      <circle cx="772" cy="244" r="3.2" fill="#472215" fill-opacity=".6"/>
+      <path d="M596 316 C640 300 800 300 844 316 C850 330 846 342 836 346 C792 334 648 334 604 346 C594 342 590 330 596 316 Z" fill="#a54b2a"/>
+      <g fill="none" stroke="#472215" stroke-opacity=".5" stroke-width="1" stroke-dasharray="3 3">
+        <path d="M610 324 C660 312 780 312 830 324"/>
+        <path d="M612 332 C662 321 778 321 828 332"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ================= HERO FIT TEST (landed state) ================= -->
+<header class="hero">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <span class="wordmark">BRIM &amp; CROWN</span>
+      <ul><li>Shop</li><li>Fit guide</li><li>Sound</li><li class="tnum">Bag (0)</li></ul>
+    </nav>
+
+    <div class="hero-desktop">
+      <svg viewBox="0 0 1440 820" role="img" aria-label="Hero fit test: split headline around a placeholder portrait wearing the Clay cap">
+        <use href="#bust" width="1440" height="820"/>
+        <!-- brim line: the headline's baseline -->
+        <line x1="72" y1="352" x2="560" y2="352" stroke="#472215" stroke-opacity=".28" stroke-width="1"/>
+        <line x1="880" y1="352" x2="1368" y2="352" stroke="#472215" stroke-opacity=".28" stroke-width="1"/>
+        <g stroke="#472215" stroke-width="1" fill="none">
+          <line x1="596" y1="352" x2="844" y2="352"/>
+          <line x1="596" y1="345" x2="596" y2="359"/><line x1="844" y1="345" x2="844" y2="359"/>
+          <!-- crown -->
+          <polyline points="668,226 600,150 520,150"/>
+          <!-- stitching -->
+          <polyline points="806,322 868,170 950,170"/>
+          <!-- brim -->
+          <polyline points="844,352 900,540 980,540"/>
+        </g>
+        <circle cx="668" cy="226" r="2.5" fill="#472215"/><circle cx="806" cy="322" r="2.5" fill="#472215"/>
+        <text class="callout-text" x="512" y="154" text-anchor="end">CROWN · 11 cm</text>
+        <text class="callout-text" x="958" y="174">STITCHING · 8 ROWS</text>
+        <text class="callout-text" x="988" y="544">BRIM · 7 cm, PRE-CURVED</text>
+        <!-- split headline: two lines a side on the brim baseline -->
+        <g class="hero-headline" style="font-size:104px">
+          <text id="h-every" x="560" y="352" text-anchor="end">Every</text>
+          <text id="h-head" x="560" y="446" text-anchor="end">head</text>
+          <text id="h-deserves" x="880" y="352">deserves</text>
+          <text id="h-crown" x="880" y="446">a crown.</text>
+        </g>
+      </svg>
+      <p class="hero-sub">Caps and hats, picked one at a time and delivered across Kenya.</p>
+      <p class="hero-actions"><a class="link">Shop the crowns</a><a class="link">Order on WhatsApp</a></p>
+    </div>
+
+    <div class="hero-mobile">
+      <h1>Every head<br>deserves<br>a crown.</h1>
+      <svg viewBox="470 160 500 640" role="img" aria-label="Placeholder portrait wearing the Clay cap"><use href="#bust" width="1440" height="820"/></svg>
+      <p class="sub">Caps and hats, picked one at a time and delivered across Kenya.</p>
+      <div class="acts"><a>Shop the crowns <span>→</span></a><a>Order on WhatsApp <span>→</span></a></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="label" style="color:var(--ink-soft);padding-top:28px">Style tile · Phase 0 · static and unanimated. The portrait and the caps are drawn placeholders.</p>
+
+  <!-- ================= PAPER AND INK ================= -->
+  <section class="block" aria-labelledby="s-paper">
+    <div class="block-head"><h2 id="s-paper" class="label">Paper and ink</h2><span class="label">OKLCH · contrast on paper</span></div>
+    <div class="chips">
+      <div class="chip"><div class="sw" style="background:var(--paper)"></div><p><b>paper</b>0.885 0.004 250<br>#d7d9dc · page</p></div>
+      <div class="chip"><div class="sw" style="background:var(--paper-deep)"></div><p><b>paper_deep</b>0.835 0.005 250<br>#c6c9cc · plinths</p></div>
+      <div class="chip"><div class="sw" style="background:var(--ink)"></div><p><b>ink</b>0.195 0.008 260<br>#131519 · 12.9:1</p></div>
+      <div class="chip"><div class="sw" style="background:var(--ink-soft)"></div><p><b>ink_soft</b>0.43 0.008 260<br>#4d5054 · 5.7:1</p></div>
+      <div class="chip"><div class="sw" style="background:var(--night)"></div><p><b>night</b>0.175 0.010 260<br>#0e1115 · one dark room</p></div>
+      <div class="chip"><div class="sw" style="background:var(--night-ink)"></div><p><b>night_ink</b>0.93 0.004 250<br>#e6e8ea · 15.4:1 on night</p></div>
+      <div class="chip"><div class="sw" style="background:linear-gradient(var(--hairline),var(--hairline)) center/100% 1px no-repeat, var(--paper)"></div><p><b>hairline</b>ink at 18%<br>decorative rules only</p></div>
+    </div>
+  </section>
+
+  <!-- ================= TYPE ================= -->
+  <section class="block" aria-labelledby="s-type">
+    <div class="block-head"><h2 id="s-type" class="label">Type</h2><span class="label">Mona Sans · Newsreader · both OFL</span></div>
+    <div class="type-row"><span class="label">Display, entry → rest</span>
+      <div class="pair"><div><div class="d-entry">Every head</div><small class="label" style="color:var(--ink-soft)">wdth 75 · wght 800</small></div><div><div class="d-rest">Every head</div><small class="label" style="color:var(--ink-soft)">wdth 104 · wght 700</small></div></div></div>
+    <div class="type-row"><span class="label">Section title</span><div class="d-title">Anatomy of a crown</div></div>
+    <div class="type-row"><span class="label">Manifesto</span><div class="d-manifesto">A hat is the first thing people notice and the last thing you put on.</div></div>
+    <div class="type-row"><span class="label">Body · 62ch</span><p class="d-body">We pick every hat on this wall ourselves, for its cloth, its shape and the way it sits. Nairobi same day if you order by 2 pm. Rest of Kenya in 1–3 days.</p></div>
+    <div class="type-row"><span class="label">Placard</span><div><div class="p-name">Bucket hat</div><div class="p-meaning">Jacaranda</div><div class="p-caption" style="margin-top:6px">Washed canvas · 56–59 cm</div></div></div>
+    <div class="type-row"><span class="label">Labels and UI</span><div class="pair"><span class="label" style="color:var(--deep)">Crown · Brim · Eyelets</span><a class="link">Add to bag</a><a class="link">Order on WhatsApp</a><span class="tnum" style="font-weight:560">KES 2,800</span></div></div>
+  </section>
+
+  <!-- ================= PLACARD + CALLOUT ================= -->
+  <section class="block" aria-labelledby="s-placard">
+    <div class="block-head"><h2 id="s-placard" class="label">Hairline callout and placard</h2><span class="label">Labels and lines in the hat's deep colour</span></div>
+    <div class="grid">
+      <div class="drawing">
+        <svg viewBox="0 0 760 460" role="img" aria-label="Side view of the Clay cap with measurements">
+          <g fill="none" stroke="#472215" stroke-width="1">
+            <!-- crown height 11 cm -->
+            <line x1="96" y1="128" x2="96" y2="300"/><line x1="89" y1="128" x2="103" y2="128"/><line x1="89" y1="300" x2="103" y2="300"/>
+            <line x1="103" y1="128" x2="300" y2="128" stroke-opacity=".3" stroke-dasharray="2 4"/>
+            <!-- brim 7 cm -->
+            <line x1="452" y1="372" x2="664" y2="372"/><line x1="452" y1="365" x2="452" y2="379"/><line x1="664" y1="365" x2="664" y2="379"/>
+            <line x1="452" y1="318" x2="452" y2="365" stroke-opacity=".3" stroke-dasharray="2 4"/>
+            <!-- leaders -->
+            <polyline points="304,130 330,62 420,62"/>
+            <polyline points="254,196 220,64 150,64"/>
+            <polyline points="560,334 600,248 640,248"/>
+            <polyline points="220,296 200,410 130,410"/>
+            <polyline points="148,286 150,350 60,350" />
+          </g>
+          <!-- cap, side view -->
+          <path d="M140 300 C140 196 214 128 304 128 C392 128 444 196 452 300 Z" fill="#bd5833"/>
+          <path d="M440 296 C520 296 600 312 664 340 C662 348 654 352 644 352 C590 330 520 320 446 318 Z" fill="#a54b2a"/>
+          <g fill="none" stroke="#472215" stroke-opacity=".45">
+            <path d="M304 130 C300 190 300 250 304 300"/>
+            <path d="M304 130 C250 150 196 220 186 300"/>
+            <path d="M460 306 C530 309 596 322 650 344" stroke-dasharray="3 3"/>
+            <path d="M458 313 C528 316 592 328 644 349" stroke-dasharray="3 3"/>
+            <path d="M146 300 L450 300" stroke-dasharray="4 3" stroke-opacity=".6"/>
+          </g>
+          <circle cx="304" cy="128" r="7" fill="#bd5833" stroke="#472215" stroke-opacity=".5"/>
+          <circle cx="254" cy="196" r="3.4" fill="#472215" fill-opacity=".65"/>
+          <rect x="132" y="282" width="16" height="10" fill="#8a6a3a"/>
+          <g class="callout-text">
+            <text x="428" y="66">BUTTON</text>
+            <text x="142" y="68" text-anchor="end">EYELETS</text>
+            <text x="648" y="252">BRIM, 8 ROWS</text>
+            <text x="122" y="414" text-anchor="end">SWEATBAND</text>
+            <text x="52" y="354" text-anchor="end">STRAP</text>
+            <text x="82" y="218" text-anchor="end">11 cm</text>
+            <text x="558" y="396" text-anchor="middle">7 cm</text>
+          </g>
+        </svg>
+      </div>
+      <aside class="placard" aria-label="Placard: six-panel cap in Clay">
+        <div class="p-name">Six-panel cap</div>
+        <div class="p-meaning">Clay</div>
+        <hr>
+        <dl>
+                    <dt class="label">Material</dt><dd>Cotton twill, cotton sweatband</dd>
+          <dt class="label">Crown</dt><dd class="tnum">11 cm</dd>
+          <dt class="label">Brim</dt><dd class="tnum">7 cm</dd>
+          <dt class="label">Size</dt><dd class="tnum">54–61 cm adjustable</dd>
+        </dl>
+        <div class="price tnum">KES 2,800</div>
+        <div class="swatches"><span class="dot" style="background:var(--clay-swatch)"></span>Terracotta <span class="dot" style="background:var(--ink)"></span>Ink</div>
+        <div class="sizes" role="group" aria-label="Size"><span class="size">S</span><span class="size on focus">M</span><span class="size">L</span><span class="size">XL</span></div>
+        <div class="actions"><span class="primary">Add to bag <span class="tnum">KES 2,800</span></span><a class="link">Pay with M-PESA</a><a class="link">Order on WhatsApp</a></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ================= STITCH ================= -->
+  <section class="block stitch" aria-labelledby="s-stitch">
+    <div class="block-head"><h2 id="s-stitch" class="label">The stitch</h2><span class="label">Running stitch, dash 7 · gap 5, through an eyelet at each section edge</span></div>
+    <svg viewBox="0 0 1296 300" role="img" aria-label="The running-stitch thread passing through an eyelet at a section boundary">
+      <line x1="0" y1="150" x2="1296" y2="150" stroke="oklch(0.195 0.008 260 / .18)" stroke-width="1"/>
+      <text x="1296" y="140" text-anchor="end" class="callout-text" style="fill:var(--ink-soft)">SECTION EDGE</text>
+      <!-- drawn part -->
+      <path d="M238 0 C238 60 300 92 300 150" fill="none" stroke="#472215" stroke-width="1.4" stroke-dasharray="7 5" stroke-linecap="round"/>
+      <!-- still to draw -->
+      <path d="M300 150 C300 210 220 240 238 300" fill="none" stroke="#472215" stroke-opacity=".22" stroke-width="1" stroke-dasharray="1 5"/>
+      <circle cx="300" cy="150" r="7" fill="var(--paper)" stroke="#472215" stroke-width="1.2"/>
+      <circle cx="300" cy="150" r="2.4" fill="#472215"/>
+      <text x="330" y="96" class="callout-text">DRAWN WITH SCROLL</text>
+      <text x="330" y="226" class="callout-text" style="opacity:.6">STILL TO DRAW</text>
+    </svg>
+  </section>
+</main>
+
+<!-- ================= TWO ROOMS ================= -->
+<section class="block" aria-labelledby="s-rooms">
+  <div class="wrap"><div class="block-head"><h2 id="s-rooms" class="label">Two hat tints, side by side</h2><span class="label">Text ink_on_tint · secondary soft_on_tint · lines deep</span></div></div>
+  <div class="rooms">
+    <div class="room clay">
+      <div>
+        <span class="label">Clay · 6-panel cap</span>
+        <h3>Colour lives in the crown.</h3>
+        <p class="line">The red earth of a Kiambu road after rain.</p>
+        <p class="meta tnum">Cotton twill · KES 2,800</p>
+      </div>
+      <div class="foot">
+        <a class="link focusdemo">View this cap</a>
+        <table><tr><td>tint</td><td>#f4d7cd</td></tr><tr><td>ink</td><td>#1e130f · 13.4:1</td></tr><tr><td>soft</td><td>#5a4c48 · 6.0:1</td></tr><tr><td>deep</td><td>#472215 · 10.2:1</td></tr><tr><td>swatch</td><td><span class="dot" style="background:var(--clay-swatch);width:12px;height:12px"></span> 3.4:1, dots only</td></tr></table>
+      </div>
+    </div>
+    <div class="room jacaranda">
+      <div>
+        <span class="label">Jacaranda · Bucket hat</span>
+        <h3>Colour lives in the crown.</h3>
+        <p class="line">Nairobi in November, when the streets turn purple.</p>
+        <p class="meta tnum">Washed canvas · KES 3,200</p>
+      </div>
+      <div class="foot">
+        <a class="link focusdemo">View this hat</a>
+        <table><tr><td>tint</td><td>#e1d9f2</td></tr><tr><td>ink</td><td>#17141e · 13.3:1</td></tr><tr><td>soft</td><td>#514d59 · 6.0:1</td></tr><tr><td>deep</td><td>#332647 · 10.2:1</td></tr><tr><td>swatch</td><td><span class="dot" style="background:var(--jacaranda-swatch);width:12px;height:12px"></span> 2.4:1, dots only</td></tr></table>
+      </div>
+    </div>
+  </div>
+  <div class="wrap" style="padding-top:32px">
+    <p class="label" style="color:var(--ink-soft);margin-bottom:12px">The bleed path, through OKLCH: paper → Clay (lightness and chroma only) → Jacaranda (short way round the hue circle)</p>
+    <div class="bleed">
+      <div style="background:#d7d9dc"></div><div style="background:#dbd8d7"></div><div style="background:#e2d8d5"></div><div style="background:#e8d8d2"></div><div style="background:#eed7d0"></div>
+      <div style="background:#f4d7cd"></div><div style="background:#f4d5d6"></div><div style="background:#f1d5e1"></div><div style="background:#ead7eb"></div><div style="background:#e1d9f2"></div>
+    </div>
+    <div class="bleed-cap"><span>paper</span><span>hue snap</span><span>25%</span><span>50%</span><span>75%</span><span>Clay</span><span>25%</span><span>50%</span><span>75%</span><span>Jacaranda</span></div>
+  </div>
+</section>
+
+<!-- ================= NIGHT ================= -->
+<footer class="night">
+  <span class="label">The one dark room · the Midnight room and the footer</span>
+  <h3 style="margin-top:20px">Midnight</h3>
+  <p class="line">A deep navy cap for the hours after dark.</p>
+  <div class="newsletter"><div style="flex:1"><span class="label">New drops, first.</span><div class="field">Phone or email</div></div><a class="link">Notify me</a></div>
+  <svg class="wordmark-big" viewBox="0 0 1000 140" role="img" aria-label="Brim &amp; Crown wordmark sewn in running stitch">
+    <text id="wm" x="500" y="116" text-anchor="middle" style="font-family:'Mona Sans';font-weight:800;font-stretch:104%;font-size:124px;letter-spacing:-2px" fill="none" stroke="oklch(0.93 0.004 250)" stroke-width="1.1" stroke-dasharray="5 4" stroke-linecap="round">BRIM &amp; CROWN</text>
+  </svg>
+  <div class="disclaimer"><span>Brim &amp; Crown is a concept shop by &lt;designer name&gt;. Hats are AI-generated examples; prices and delivery terms are fictional.</span><span>Shop · Fit guide · WhatsApp · Instagram · Delivery &amp; returns</span></div>
+</footer>
+
+<p class="notes">Fonts: Mona Sans (GitHub, SIL OFL 1.1) and Newsreader (Production Type, SIL OFL 1.1), loaded from Google Fonts for this tile only. Every colour comes from DESIGN.md. Phase 1 ports this page to the /lab/tile route with self-hosted fonts.</p>
+</body>
+</html>

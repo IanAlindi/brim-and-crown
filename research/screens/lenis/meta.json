@@ -1,0 +1,55 @@
+{
+  "slug": "lenis",
+  "url": "https://lenis.dev/",
+  "captured": "2026-11-25T07:30:53.096Z",
+  "notes": [],
+  "consent_desktop": "none",
+  "title": "Lenis – Smooth Scroll",
+  "final_url": "https://lenis.dev/",
+  "text_sample": "SHOWCASE\nTEMPLATES\nSUBMIT\nDOCUMENTATION\nSPONSOR\nSMOOTH SCROLL\n\nSCROLL\n\nTO EXPLORE\n\nTHE SMOOTH SCROLL LIBRARY\n\nBY DARKROOM.ENGINEERING\n\nDOCUMENTATION\nDOCUMENTATION\nSHOWCASE\nSHOWCASE\nWHYSMOOTHSCROLL?\n\nSmooth scroll used to be a hard sell — hacky, heavy, inaccessible. Not anymore. Lenis settled the deb",
+  "doc_height_initial": 37462,
+  "scroll": [
+    {
+      "step": 1,
+      "scrollY": 3656
+    },
+    {
+      "step": 2,
+      "scrollY": 7281
+    },
+    {
+      "step": 3,
+      "scrollY": 10937
+    },
+    {
+      "step": 4,
+      "scrollY": 14593
+    },
+    {
+      "step": 5,
+      "scrollY": 18249
+    },
+    {
+      "step": 6,
+      "scrollY": 21905
+    },
+    {
+      "step": 7,
+      "scrollY": 25561
+    },
+    {
+      "step": 8,
+      "scrollY": 29217
+    },
+    {
+      "step": 9,
+      "scrollY": 32873
+    },
+    {
+      "step": 10,
+      "scrollY": 36562
+    }
+  ],
+  "doc_height_final": 37462,
+  "consent_mobile": "none"
+}

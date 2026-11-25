@@ -1,0 +1,450 @@
+{
+  "viewport": "1440x900",
+  "cssVars": {
+    "--color--dark-green": "#282c20",
+    "--color--white": "#f4f4ed",
+    "--padding--container": "1.25rem",
+    "--gap": "1.25rem",
+    "--on-t-nav-spacer": "5.375rem",
+    "--color--black": "#111112",
+    "--text--h1": "4rem",
+    "--padding--xlarge": "5rem",
+    "--padding--med": "3rem",
+    "--gap--med<deleted|variable-196f1660-85b7-2eda-5ec8-e43ca0f5032d>": "2rem",
+    "--color--lime-off": "#b2c73a",
+    "--color--lime": "#d2ff00",
+    "--color--green-off-white-1": "#dde1d2",
+    "--color--lime-zero": "#d2ff0000",
+    "--text--btn-primary": "1rem",
+    "--text--btn-nav": "1.25rem",
+    "--text--btn-footer": "1.875rem",
+    "--color--green-off-white-2": "#b4b8a5",
+    "--color--dark-green-tint-2": "#535450",
+    "--color--grey-on-track": "#b9bbad",
+    "--text--impact": "7.9375rem",
+    "--grid-spacer": "31.51vh",
+    "--color--dark-green-tint-1": "#3b3c38",
+    "--padding--small": "2rem",
+    "--color--grey-1": "#ebeee0",
+    "--color--green-light": "#ebeee0",
+    "--text--h2": "4.5rem",
+    "--text--h3": "2rem",
+    "--text--h4": "1.5rem",
+    "--text--h5": "1.2rem",
+    "--text--h6": "1rem",
+    "--padding--mini": "1rem",
+    "--padding--large": "4rem",
+    "--radius--small": "1rem",
+    "--radius--med": "3rem",
+    "--radius--large": "6.25rem",
+    "--vh": "1vh",
+    "--max-vh": "100vh",
+    "--grid-col": "25.4375rem",
+    "--oval-side-offset": "3rem",
+    "--poduim-offset": "-17.5rem",
+    "--text--reg": "1.6rem",
+    "--text--med": "2.76rem",
+    "--text--btn-tertiary": ".875px",
+    "--text--eyebrow": ".578125rem",
+    "--color--cream": "#efefe5",
+    "--color--grey-2": "#c8cbbd",
+    "--color--orange": "#ff6b00",
+    "--cubic-default": "cubic-bezier(0.65, 0.05, 0, 1)",
+    "--duration-default": "0.75s",
+    "--animation-default": "var(--duration-default) var(--cubic-default)",
+    "--section-padding": "calc(3.5rem + (var(--gap) * 2))",
+    "--container-padding": "2rem",
+    "--nav-height": "calc(3.75rem (var(--gap) * 2))",
+    "--min-width": "992px",
+    "--max-width": "1920px",
+    "--design-width": "1728",
+    "--design-unit": "16",
+    "--scale-factor": "1",
+    "--fluid-container": "clamp(var(--min-width), 100vw, var(--max-width))",
+    "--fluid-font": "calc(var(--fluid-container) / var(--design-width) * var(--design-unit) * var(--scale-factor))"
+  },
+  "fonts": [
+    [
+      "Mona Sans Variable",
+      308
+    ],
+    [
+      "Brier",
+      28
+    ]
+  ],
+  "typeStyles": [
+    [
+      "span | 13.3333px/13.3333px | w800 | ls normal | uppercase",
+      69
+    ],
+    [
+      "span | 25px/25px | w800 | ls normal | uppercase",
+      55
+    ],
+    [
+      "div | 14px/20px | w400 | ls normal | none",
+      41
+    ],
+    [
+      "span | 8.33333px/8.33333px | w400 | ls normal | uppercase",
+      32
+    ],
+    [
+      "span | 16.6667px/16.6667px | w800 | ls normal | uppercase",
+      16
+    ],
+    [
+      "h3 | 12px/15px | w600 | ls normal | none",
+      16
+    ],
+    [
+      "div | 12px/15px | w700 | ls normal | none",
+      16
+    ],
+    [
+      "span | 16.6667px/20.8333px | w400 | ls -0.166667px | none",
+      14
+    ],
+    [
+      "h2 | 32px/36px | w700 | ls normal | uppercase",
+      9
+    ],
+    [
+      "span | 20px/18.8px | w400 | ls 0.666667px | none",
+      8
+    ],
+    [
+      "span | 105.833px/95.25px | w400 | ls -0.833333px | uppercase",
+      7
+    ],
+    [
+      "p | 16.6667px/20.8333px | w400 | ls normal | none",
+      5
+    ],
+    [
+      "span | 60px/53.16px | w700 | ls -1.66667px | uppercase",
+      4
+    ],
+    [
+      "span | 72.5px/62.06px | w700 | ls -1.66667px | uppercase",
+      4
+    ],
+    [
+      "strong | 14px/20px | w700 | ls normal | none",
+      3
+    ],
+    [
+      "strong | 110px/91.3px | w700 | ls -2.5px | uppercase",
+      3
+    ],
+    [
+      "span | 26.6667px/27.7333px | w400 | ls 0.666667px | none",
+      3
+    ],
+    [
+      "span | 14px/20px | w400 | ls normal | none",
+      2
+    ],
+    [
+      "span | 97.5px/78.975px | w700 | ls -2.91667px | uppercase",
+      2
+    ],
+    [
+      "span | 93.3333px/79.3333px | w700 | ls -3.33333px | uppercase",
+      2
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(244, 244, 237)",
+      106
+    ],
+    [
+      "rgb(40, 44, 32)",
+      92
+    ],
+    [
+      "rgb(17, 17, 18)",
+      40
+    ],
+    [
+      "rgb(210, 255, 0)",
+      29
+    ],
+    [
+      "rgb(83, 84, 80)",
+      22
+    ],
+    [
+      "rgb(221, 225, 210)",
+      17
+    ],
+    [
+      "rgb(180, 184, 165)",
+      16
+    ],
+    [
+      "rgb(178, 199, 58)",
+      9
+    ]
+  ],
+  "backgrounds": [
+    [
+      "rgb(210, 255, 0)",
+      37
+    ],
+    [
+      "rgb(59, 60, 56)",
+      27
+    ],
+    [
+      "rgb(178, 199, 58)",
+      9
+    ],
+    [
+      "rgb(0, 0, 0)",
+      7
+    ],
+    [
+      "rgb(17, 17, 18)",
+      2
+    ],
+    [
+      "rgba(255, 255, 255, 0)",
+      1
+    ],
+    [
+      "rgba(255, 255, 255, 0.75)",
+      1
+    ],
+    [
+      "rgb(83, 84, 80)",
+      1
+    ]
+  ],
+  "spacing": [
+    [
+      "16.6667px",
+      65
+    ],
+    [
+      "8.33333px",
+      50
+    ],
+    [
+      "33.3333px",
+      13
+    ],
+    [
+      "13.3333px",
+      8
+    ],
+    [
+      "50px",
+      5
+    ],
+    [
+      "25px",
+      4
+    ],
+    [
+      "3.33333px",
+      4
+    ],
+    [
+      "4.16667px",
+      2
+    ],
+    [
+      "160px",
+      2
+    ],
+    [
+      "26.6667px",
+      2
+    ],
+    [
+      "80px",
+      1
+    ],
+    [
+      "63px",
+      1
+    ],
+    [
+      "1080px",
+      1
+    ],
+    [
+      "113.125px",
+      1
+    ],
+    [
+      "75.78px",
+      1
+    ],
+    [
+      "15.03px",
+      1
+    ]
+  ],
+  "radii": [
+    [
+      "44.2167px",
+      7
+    ],
+    [
+      "7.2px",
+      6
+    ],
+    [
+      "14px",
+      2
+    ],
+    [
+      "9.86667px",
+      1
+    ],
+    [
+      "2.66667px",
+      1
+    ]
+  ],
+  "transitions": [
+    [
+      "opacity 0.75s cubic-bezier(0.65, 0.05, 0, 1)",
+      16
+    ],
+    [
+      "clip-path, transform 0.75s, 0.75s cubic-bezier(0.65, 0.05, 0, 1), cubic-bezier(0.65, 0.05, 0, 1)",
+      16
+    ],
+    [
+      "opacity 0.1s ease-in-out",
+      4
+    ],
+    [
+      "fill 0.75s cubic-bezier(0.65, 0.05, 0, 1)",
+      2
+    ],
+    [
+      "border-color, background-color 0.75s, 0.75s cubic-bezier(0.65, 0.05, 0, 1), cubic-bezier(0.65, 0.05, 0, 1)",
+      1
+    ],
+    [
+      "color 0.75s cubic-bezier(0.65, 0.05, 0, 1)",
+      1
+    ],
+    [
+      "height 0.2s ease",
+      1
+    ],
+    [
+      "clip-path 0.75s cubic-bezier(0.65, 0.05, 0, 1)",
+      1
+    ]
+  ],
+  "maxWidths": [
+    [
+      "100%",
+      65
+    ],
+    [
+      "1440px",
+      8
+    ],
+    [
+      "80%",
+      1
+    ],
+    [
+      "800px",
+      1
+    ],
+    [
+      "1068px",
+      1
+    ]
+  ],
+  "libs": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotive": false,
+    "three": false,
+    "canvases": 21,
+    "framer": false,
+    "webflow": true,
+    "scripts": [
+      "https://www.googletagmanager.com/gtag/js?id=G-P8L2KTXDN0&gtg_health=1"
+    ]
+  },
+  "sections": [
+    {
+      "tag": "div",
+      "cls": "taxi-w",
+      "height": 13577
+    },
+    {
+      "tag": "section",
+      "cls": "s home-hero",
+      "height": 900
+    },
+    {
+      "tag": "section",
+      "cls": "s home-marquee",
+      "height": 900
+    },
+    {
+      "tag": "section",
+      "cls": "s",
+      "height": 1027
+    },
+    {
+      "tag": "section",
+      "cls": "s is-horizontal-track",
+      "height": 3143
+    },
+    {
+      "tag": "section",
+      "cls": "s is-otot-home",
+      "height": 900
+    },
+    {
+      "tag": "section",
+      "cls": "s is-otot-end",
+      "height": 900
+    },
+    {
+      "tag": "section",
+      "cls": "s home-helmets",
+      "height": 1696
+    },
+    {
+      "tag": "section",
+      "cls": "s",
+      "height": 476
+    },
+    {
+      "tag": "section",
+      "cls": "s is-lando-exe",
+      "height": 907
+    },
+    {
+      "tag": "section",
+      "cls": "s is-home-collabs",
+      "height": 795
+    },
+    {
+      "tag": "section",
+      "cls": "s is-callout-socials",
+      "height": 965
+    },
+    {
+      "tag": "section",
+      "cls": "s is-footer",
+      "height": 967
+    }
+  ]
+}

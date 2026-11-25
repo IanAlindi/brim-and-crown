@@ -1,0 +1,263 @@
+{
+  "viewport": "390x844",
+  "cssVars": {},
+  "fonts": [
+    [
+      "Spacegrotesk",
+      644
+    ],
+    [
+      "Nbarchitektstd",
+      438
+    ],
+    [
+      "T 012",
+      73
+    ],
+    [
+      "Fkrastergrotesktrial Rounded",
+      12
+    ]
+  ],
+  "typeStyles": [
+    [
+      "span | 14.82px/19.7106px | w300 | ls normal | none",
+      448
+    ],
+    [
+      "span | 10.8556px/10.8556px | w400 | ls normal | none",
+      428
+    ],
+    [
+      "span | 14.82px/22.5264px | w300 | ls normal | none",
+      196
+    ],
+    [
+      "span | 80.9913px/50.2146px | w400 | ls normal | uppercase",
+      40
+    ],
+    [
+      "span | 75.9525px/47.0906px | w400 | ls normal | uppercase",
+      32
+    ],
+    [
+      "span | 29.64px/29.64px | w400 | ls -1.54128px | none",
+      12
+    ],
+    [
+      "div | 10.8556px/10.8556px | w400 | ls 0.325669px | none",
+      4
+    ],
+    [
+      "div | 12.8193px/12.8193px | w400 | ls 0.384579px | none",
+      3
+    ],
+    [
+      "div | 13px/13px | w400 | ls normal | uppercase",
+      3
+    ],
+    [
+      "h1 | 80.9913px/50.2146px | w400 | ls normal | uppercase",
+      1
+    ]
+  ],
+  "textColors": [
+    [
+      "rgb(7, 7, 7)",
+      1164
+    ],
+    [
+      "rgb(255, 235, 176)",
+      3
+    ]
+  ],
+  "backgrounds": [
+    [
+      "rgb(7, 7, 7)",
+      8
+    ],
+    [
+      "rgb(255, 223, 196)",
+      1
+    ],
+    [
+      "rgb(0, 0, 0)",
+      1
+    ]
+  ],
+  "spacing": [
+    [
+      "3px",
+      20
+    ],
+    [
+      "2.964px",
+      12
+    ],
+    [
+      "4px",
+      11
+    ],
+    [
+      "1.51562px",
+      6
+    ],
+    [
+      "1px",
+      6
+    ],
+    [
+      "47.424px",
+      5
+    ],
+    [
+      "21.84px",
+      4
+    ],
+    [
+      "20.748px",
+      4
+    ],
+    [
+      "-1px",
+      4
+    ],
+    [
+      "-10px",
+      3
+    ],
+    [
+      "-5px",
+      3
+    ],
+    [
+      "0.9633px",
+      3
+    ],
+    [
+      "5px",
+      2
+    ],
+    [
+      "14.547px",
+      2
+    ],
+    [
+      "3.12px",
+      2
+    ],
+    [
+      "57.2793px",
+      2
+    ]
+  ],
+  "radii": [
+    [
+      "100%",
+      5
+    ],
+    [
+      "1px",
+      2
+    ]
+  ],
+  "transitions": [
+    [
+      "opacity 0.3s ease",
+      9
+    ],
+    [
+      "color, text-shadow 1s, 1s cubic-bezier(0.2, 1, 0.3, 1), cubic-bezier(0.2, 1, 0.3, 1)",
+      8
+    ],
+    [
+      "opacity 0.5s cubic-bezier(0.2, 1, 0.3, 1)",
+      8
+    ],
+    [
+      "transform 0.3s ease",
+      2
+    ],
+    [
+      "opacity 0.5s ease-in-out",
+      2
+    ],
+    [
+      "background 1s ease",
+      1
+    ],
+    [
+      "transform 0.2s ease",
+      1
+    ]
+  ],
+  "maxWidths": [
+    [
+      "100%",
+      72
+    ],
+    [
+      "283.655px",
+      1
+    ]
+  ],
+  "libs": {
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": true,
+    "locomotive": false,
+    "three": true,
+    "canvases": 4,
+    "framer": false,
+    "webflow": true,
+    "scripts": [
+      "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js",
+      "https://cdn.prod.website-files.com/675835c7f4ae1fa1a79b3733/js/webflow.schunk.57d5559d2f0cd9f8.js",
+      "https://cdn.prod.website-files.com/675835c7f4ae1fa1a79b3733/js/webflow.schunk.151f6812d738e368.js",
+      "https://cdn.prod.website-files.com/675835c7f4ae1fa1a79b3733/js/webflow.schunk.438330566ff1c717.js",
+      "https://cdn.prod.website-files.com/675835c7f4ae1fa1a79b3733/js/webflow.eb8f2d9a.8bd72c3536ba55ec.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js",
+      "https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@1.4.18/dist/unicornStudio.umd.js",
+      "https://unpkg.com/lenis@1.3.1/dist/lenis.min.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"
+    ]
+  },
+  "sections": [
+    {
+      "tag": "nav",
+      "cls": "nav_fixed",
+      "height": 49
+    },
+    {
+      "tag": "section",
+      "cls": "section_index",
+      "height": 844
+    },
+    {
+      "tag": "section",
+      "cls": "section_-ollections index-scroll-trigger",
+      "height": 904
+    },
+    {
+      "tag": "section",
+      "cls": "section_mission lazy-section",
+      "height": 1973
+    },
+    {
+      "tag": "section",
+      "cls": "section_past-drop lazy-section",
+      "height": 753
+    },
+    {
+      "tag": "section",
+      "cls": "section_gallery trigger-width-increase t",
+      "height": 756
+    },
+    {
+      "tag": "section",
+      "cls": "section_footer lazy-section",
+      "height": 844
+    }
+  ]
+}
