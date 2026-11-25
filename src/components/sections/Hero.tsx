@@ -11,16 +11,25 @@ import { sound } from "@/sound/engine";
 
 gsap.registerPlugin(ScrollTrigger);
 
-type Portrait = { width: number; height: number; head: { top: number; left: number; right: number; cx: number }; variants: { w: number; h: number; avif: string; webp: string }[] };
+type Variant = { w: number; h: number; avif: string; webp: string };
+type Portrait = {
+  width: number; height: number; variants: Variant[];
+  head: { top: number; left: number; right: number; cx: number };
+  /** the same man actually wearing each hat, aligned to the base portrait, with the hat's measured box */
+  worn?: Record<string, { variants: Variant[]; hatBox: { l: number; t: number; w: number; h: number }; cut?: Variant[] }>;
+};
 
 const useIso = typeof window === "undefined" ? useEffect : useLayoutEffect;
 
 /**
  * The Crowning. Desktop: pinned for 220vh; the hat descends and turns, scrubbed by scroll, and lands at 70%.
  * On contact: thup (if sound is on), the room bleeds to the hat's tint, the split headline relaxes, callouts draw.
- * Every position comes from CSS custom properties derived from the portrait's measured head (scripts/frames.ts).
+ * What falls is the cap cut out of a photo of the same man wearing it (scripts/frames.ts aligns the photos and cuts
+ * the cap with a segmentation mask), so it lands pixel for pixel where the cap sits in that photo. On contact the
+ * worn photo fades in underneath (head shape, hairline, the brim's shadow on his brow), then the cut-out steps aside.
  */
-export function Hero({ hats, portrait }: { hats: Product[]; portrait: Portrait }) {
+export function Hero({ hats: all, portrait }: { hats: Product[]; portrait: Portrait }) {
+  const hats = all.filter((h) => portrait.worn?.[h.slug]);
   const [i, setI] = useState(0);
   const [landed, setLanded] = useState(false);
   const stage = useRef<HTMLDivElement>(null);
@@ -55,28 +64,28 @@ export function Hero({ hats, portrait }: { hats: Product[]; portrait: Portrait }
       const isDesktop = ctx.conditions?.desktop;
       gsap.set(h, { yPercent: -260 });
       gsap.set(turn, { rotation: -22, rotationY: 38, scale: 1.05, transformPerspective: 900 });
+      // landing follows the smoothed playhead, not the raw scroll position, so the worn photo never appears early
       const tl = gsap.timeline({
-        scrollTrigger: {
-          trigger: el, start: "top top", end: isDesktop ? "+=120%" : "+=90%", pin: true, scrub: 0.8, anticipatePin: 1,
-          onUpdate: (self) => land(self.progress >= 0.7),
-        },
+        scrollTrigger: { trigger: el, start: "top top", end: isDesktop ? "+=120%" : "+=90%", pin: true, scrub: 0.8, anticipatePin: 1 },
+        onUpdate: () => land(tl.time() >= 0.699),
       });
-      tl.to(h, { yPercent: 0, ease: "power1.out", duration: 0.7 }, 0).to(turn, { rotation: hat.fit?.rotate ?? -4, rotationY: 0, scale: 1, ease: "power1.out", duration: 0.7 }, 0).to({}, { duration: 0.3 });
+      tl.to(h, { yPercent: 0, ease: "power1.out", duration: 0.7 }, 0).to(turn, { rotation: 0, rotationY: 0, scale: 1, ease: "power1.out", duration: 0.7 }, 0).to({}, { duration: 0.3 });
       return () => { tl.scrollTrigger?.kill(); tl.kill(); };
     });
     return () => { mm.revert(); releaseHat("hero"); };
   }, [ready, reduced, hat]);
 
-  const fit = hat.fit ?? { scale: 1.32, x: -0.04, y: -0.3, rotate: -4 };
-  const ar = hat.image.height / hat.image.width;
+  const worn = portrait.worn![hat.slug];
+  const cut = worn.cut?.length
+    ? { width: Math.round(worn.hatBox.w * portrait.width), height: Math.round(worn.hatBox.h * portrait.height), variants: worn.cut }
+    : hat.image;
+  const ar = cut.height / cut.width;
   const vars = {
     "--p-ar": portrait.width / portrait.height,
-    "--h-top": portrait.head.top,
-    "--h-w": portrait.head.right - portrait.head.left,
-    "--h-cx": portrait.head.cx,
-    "--fit-s": fit.scale,
-    "--fit-x": fit.x,
-    "--fit-y": fit.y,
+    "--hb-l": worn.hatBox.l,
+    "--hb-t": worn.hatBox.t,
+    "--hb-w": worn.hatBox.w,
+    "--hb-h": worn.hatBox.h,
     "--hat-ar": ar,
   } as CSSProperties;
 
@@ -84,12 +93,15 @@ export function Hero({ hats, portrait }: { hats: Product[]; portrait: Portrait }
     <section aria-label="Every head deserves a crown" className={`hero ${landed ? "is-landed" : ""}`} style={vars}>
       <div ref={stage} className="hero-stage">
         <div className="hero-portrait">
-          <Picture entry={portrait} alt="Black-and-white portrait of a young man" sizes="(min-width: 768px) 60vh, 100vw" priority />
+          <Picture entry={portrait} alt="" sizes="(min-width: 768px) 62vh, 100vw" priority />
+          <div className="hero-worn">
+            <Picture entry={{ width: portrait.width, height: portrait.height, variants: worn.variants }} alt={`A young man wearing the ${hat.name}`} sizes="(min-width: 768px) 62vh, 100vw" priority />
+          </div>
         </div>
 
         <div ref={hatEl} className="hero-hat">
-          <div className="hero-hat-turn" style={{ transform: `rotate(${fit.rotate}deg)` }}>
-            <Picture entry={hat.image} alt={`${hat.name}, ${hat.colour.toLowerCase()}`} sizes="(min-width: 768px) 30vw, 60vw" priority />
+          <div className="hero-hat-turn">
+            <Picture entry={cut} alt={`${hat.name}, ${hat.colour.toLowerCase()}`} sizes="(min-width: 768px) 30vw, 60vw" priority />
           </div>
           <svg className="hero-callouts" viewBox={`0 0 100 ${100 * ar}`} aria-hidden>
             {hat.callouts.map((c, k) => {

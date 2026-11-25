@@ -147,7 +147,8 @@ export const products: Product[] = base.map((p) => ({
 export const getProduct = (slug: string) => products.find((p) => p.slug === slug);
 
 /** Hats the hero can crown with, in rotation order (each reload shows the next one). */
-export const crowningOrder = ["corduroy-camp-cap", "flame-fitted", "faded-olive-dad-cap", "graffiti-trucker", "stencil-snapback", "patchwork-cap"];
+/** (Only hats with a worn portrait in assets-src/portrait/worn/ can crown; see docs/REBRAND.md.) */
+export const crowningOrder = ["corduroy-camp-cap", "flame-fitted", "faded-olive-dad-cap", "graffiti-trucker", "patchwork-cap"];
 
 /** The four Colour Rooms and their lines. */
 export const rooms = [

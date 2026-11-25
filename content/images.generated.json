@@ -451,33 +451,245 @@
   "portrait": {
     "src": "/portrait/portrait",
     "width": 1536,
-    "height": 1793,
+    "height": 2048,
     "variants": [
       {
         "w": 1400,
-        "h": 1634,
+        "h": 1867,
         "avif": "/portrait/portrait-1400.avif",
         "webp": "/portrait/portrait-1400.webp"
       },
       {
         "w": 900,
-        "h": 1051,
+        "h": 1200,
         "avif": "/portrait/portrait-900.avif",
         "webp": "/portrait/portrait-900.webp"
       },
       {
         "w": 600,
-        "h": 700,
+        "h": 800,
         "avif": "/portrait/portrait-600.avif",
         "webp": "/portrait/portrait-600.webp"
       }
     ],
     "head": {
-      "top": 0.005577244841048522,
-      "bottom": 0.5041829336307864,
-      "left": 0.24869791666666666,
+      "top": 0.12939453125,
+      "bottom": 0.65625,
+      "left": 0.24739583333333334,
       "right": 0.7578125,
-      "cx": 0.5032552083333334
+      "cx": 0.5026041666666666
+    },
+    "worn": {
+      "corduroy-camp-cap": {
+        "variants": [
+          {
+            "w": 1400,
+            "h": 1867,
+            "avif": "/portrait/worn-corduroy-camp-cap-1400.avif",
+            "webp": "/portrait/worn-corduroy-camp-cap-1400.webp"
+          },
+          {
+            "w": 900,
+            "h": 1200,
+            "avif": "/portrait/worn-corduroy-camp-cap-900.avif",
+            "webp": "/portrait/worn-corduroy-camp-cap-900.webp"
+          },
+          {
+            "w": 600,
+            "h": 800,
+            "avif": "/portrait/worn-corduroy-camp-cap-600.avif",
+            "webp": "/portrait/worn-corduroy-camp-cap-600.webp"
+          }
+        ],
+        "hatBox": {
+          "l": 0.15885416666666666,
+          "t": 0.1240234375,
+          "w": 0.6243489583333334,
+          "h": 0.27783203125
+        },
+        "cut": [
+          {
+            "w": 900,
+            "h": 534,
+            "avif": "/portrait/worn-corduroy-camp-cap-cap-900.avif",
+            "webp": "/portrait/worn-corduroy-camp-cap-cap-900.webp"
+          },
+          {
+            "w": 520,
+            "h": 309,
+            "avif": "/portrait/worn-corduroy-camp-cap-cap-520.avif",
+            "webp": "/portrait/worn-corduroy-camp-cap-cap-520.webp"
+          }
+        ]
+      },
+      "faded-olive-dad-cap": {
+        "variants": [
+          {
+            "w": 1400,
+            "h": 1867,
+            "avif": "/portrait/worn-faded-olive-dad-cap-1400.avif",
+            "webp": "/portrait/worn-faded-olive-dad-cap-1400.webp"
+          },
+          {
+            "w": 900,
+            "h": 1200,
+            "avif": "/portrait/worn-faded-olive-dad-cap-900.avif",
+            "webp": "/portrait/worn-faded-olive-dad-cap-900.webp"
+          },
+          {
+            "w": 600,
+            "h": 800,
+            "avif": "/portrait/worn-faded-olive-dad-cap-600.avif",
+            "webp": "/portrait/worn-faded-olive-dad-cap-600.webp"
+          }
+        ],
+        "hatBox": {
+          "l": 0.1875,
+          "t": 0.1240234375,
+          "w": 0.6022135416666666,
+          "h": 0.28173828125
+        },
+        "cut": [
+          {
+            "w": 900,
+            "h": 561,
+            "avif": "/portrait/worn-faded-olive-dad-cap-cap-900.avif",
+            "webp": "/portrait/worn-faded-olive-dad-cap-cap-900.webp"
+          },
+          {
+            "w": 520,
+            "h": 324,
+            "avif": "/portrait/worn-faded-olive-dad-cap-cap-520.avif",
+            "webp": "/portrait/worn-faded-olive-dad-cap-cap-520.webp"
+          }
+        ]
+      },
+      "flame-fitted": {
+        "variants": [
+          {
+            "w": 1400,
+            "h": 1867,
+            "avif": "/portrait/worn-flame-fitted-1400.avif",
+            "webp": "/portrait/worn-flame-fitted-1400.webp"
+          },
+          {
+            "w": 900,
+            "h": 1200,
+            "avif": "/portrait/worn-flame-fitted-900.avif",
+            "webp": "/portrait/worn-flame-fitted-900.webp"
+          },
+          {
+            "w": 600,
+            "h": 800,
+            "avif": "/portrait/worn-flame-fitted-600.avif",
+            "webp": "/portrait/worn-flame-fitted-600.webp"
+          }
+        ],
+        "hatBox": {
+          "l": 0.15494791666666666,
+          "t": 0.1259765625,
+          "w": 0.6256510416666666,
+          "h": 0.27197265625
+        },
+        "cut": [
+          {
+            "w": 900,
+            "h": 522,
+            "avif": "/portrait/worn-flame-fitted-cap-900.avif",
+            "webp": "/portrait/worn-flame-fitted-cap-900.webp"
+          },
+          {
+            "w": 520,
+            "h": 301,
+            "avif": "/portrait/worn-flame-fitted-cap-520.avif",
+            "webp": "/portrait/worn-flame-fitted-cap-520.webp"
+          }
+        ]
+      },
+      "graffiti-trucker": {
+        "variants": [
+          {
+            "w": 1400,
+            "h": 1867,
+            "avif": "/portrait/worn-graffiti-trucker-1400.avif",
+            "webp": "/portrait/worn-graffiti-trucker-1400.webp"
+          },
+          {
+            "w": 900,
+            "h": 1200,
+            "avif": "/portrait/worn-graffiti-trucker-900.avif",
+            "webp": "/portrait/worn-graffiti-trucker-900.webp"
+          },
+          {
+            "w": 600,
+            "h": 800,
+            "avif": "/portrait/worn-graffiti-trucker-600.avif",
+            "webp": "/portrait/worn-graffiti-trucker-600.webp"
+          }
+        ],
+        "hatBox": {
+          "l": 0.14973958333333334,
+          "t": 0.107421875,
+          "w": 0.642578125,
+          "h": 0.29443359375
+        },
+        "cut": [
+          {
+            "w": 900,
+            "h": 550,
+            "avif": "/portrait/worn-graffiti-trucker-cap-900.avif",
+            "webp": "/portrait/worn-graffiti-trucker-cap-900.webp"
+          },
+          {
+            "w": 520,
+            "h": 318,
+            "avif": "/portrait/worn-graffiti-trucker-cap-520.avif",
+            "webp": "/portrait/worn-graffiti-trucker-cap-520.webp"
+          }
+        ]
+      },
+      "patchwork-cap": {
+        "variants": [
+          {
+            "w": 1400,
+            "h": 1867,
+            "avif": "/portrait/worn-patchwork-cap-1400.avif",
+            "webp": "/portrait/worn-patchwork-cap-1400.webp"
+          },
+          {
+            "w": 900,
+            "h": 1200,
+            "avif": "/portrait/worn-patchwork-cap-900.avif",
+            "webp": "/portrait/worn-patchwork-cap-900.webp"
+          },
+          {
+            "w": 600,
+            "h": 800,
+            "avif": "/portrait/worn-patchwork-cap-600.avif",
+            "webp": "/portrait/worn-patchwork-cap-600.webp"
+          }
+        ],
+        "hatBox": {
+          "l": 0.16536458333333334,
+          "t": 0.1171875,
+          "w": 0.6139322916666666,
+          "h": 0.27685546875
+        },
+        "cut": [
+          {
+            "w": 900,
+            "h": 541,
+            "avif": "/portrait/worn-patchwork-cap-cap-900.avif",
+            "webp": "/portrait/worn-patchwork-cap-cap-900.webp"
+          },
+          {
+            "w": 520,
+            "h": 313,
+            "avif": "/portrait/worn-patchwork-cap-cap-520.avif",
+            "webp": "/portrait/worn-patchwork-cap-cap-520.webp"
+          }
+        ]
+      }
     }
   }
 }

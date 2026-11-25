@@ -68,6 +68,9 @@ as fallbacks until the photos exist.
 | portrait/portrait-a.png (+ portrait-b, unused) | hero | 3:4, transparent; synthetic person, placeholder for client launches | 175 each |
 | worn/*.png (6: biashara-street, kenyatta-avenue, ngong-road, westlands, uhuru-park, kilimani) | Worn in Nairobi, product pages | 3:4 or 4:3, hat as reference image, selective colour; synthetic people | 175 each |
 | hats/first-test/*.png (4) | reference only | 2 × Nano Banana 2.1, 2 × GPT 2.6 | 480 total |
+| portrait/worn/*.png (5: corduroy-camp-cap, flame-fitted, faded-olive-dad-cap, graffiti-trucker, patchwork-cap) | hero: the same man wearing each crowning cap | 3:4, transparent; edits of portrait-a with the hat as a second reference | 175 each |
+| portrait/worn-mask/*.png (5, same slugs) | hero: exact cap outline, cuts the falling cap and limits colour to the cap | SAM 3.1 segmentation ("baseball cap") of each worn photo | 35 each |
+| portrait/worn-test/*.png (2) | reference only | GPT 2.6 vs Nano Banana 2.1 for the worn edit; GPT 2.6 kept the face and light | — |
 
-Total: about 4,500 credits. Processed outputs (AVIF/WebP, OG PNGs) are in `public/products`, `public/portrait`, `public/worn`.
+Total before the hero rework: about 4,500 credits; the worn hero set adds about 1,050. Processed outputs (AVIF/WebP, OG PNGs) are in `public/products`, `public/portrait`, `public/worn`.
 Commercial use: check Magnific's terms before a client launch. People are AI-generated, not real individuals.

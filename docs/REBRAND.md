@@ -29,8 +29,13 @@ Everything brand-specific is in **two files and one folder**. Nothing else needs
 ## 3. People and places (15 minutes)
 
 - Hero portrait: a person with **no hat**, head near the top, plain or transparent background, as
-  `assets-src/portrait/portrait-a.png`. `npm run frames` greys it and measures the head so hats land on it.
-  If a hat sits too high or low, adjust its `fit` (`scale`, `x`, `y`, `rotate`) in `content/products.ts`.
+  `assets-src/portrait/portrait-a.png`.
+- Hero worn photos: the **same person, same pose and light, wearing each hat** in `crowningOrder`, as
+  `assets-src/portrait/worn/<slug>.png` (shoot them in one session without moving the camera, or generate them as
+  edits of the portrait with the hat as a reference). Add a black-and-white mask of just the hat as
+  `assets-src/portrait/worn-mask/<slug>.png` (white = hat; any segmentation tool, or paint it). `npm run frames`
+  aligns each photo to the portrait, cuts the hat out with its mask and records where it sits; the hero drops that
+  exact hat onto that spot. A hat without a worn photo is left out of the hero rotation.
 - Worn photos: `assets-src/worn/<slug>.png`, black and white with only the hat in colour; list them in `worn`.
 
 ## 4. Check (5 minutes)

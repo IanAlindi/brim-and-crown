@@ -243,3 +243,12 @@ Open Font License 1.1 (Production Type, on Google Fonts). Neither font is on the
     `pathLength` dashes renders broken in Chrome.
 22. **Performance trade-off recorded:** the JS budget is over by 30–60 KB (see README); not refactored without the
     designer's say.
+23. **The hero lands a real worn cap (replaces 19, after the designer's review: "it should feel like he's actually
+    wearing the hat").** A product cut-out pasted on a head never sits right: wrong angle, no head inside it, no brim
+    shadow. Now each crowning cap has a photo of the same man wearing it (`assets-src/portrait/worn/`), aligned to the
+    hatless portrait by neck and shoulders, and a segmentation mask of the cap (`worn-mask/`). `scripts/frames.ts`
+    cuts the cap out of the worn photo with that mask; that exact cut-out is what falls, and it lands on the cap's box
+    in the worn photo (measured within 0.3 px at 1440 and 390). On contact the worn photo fades in underneath, the
+    cut-out steps aside once it is fully in (identical pixels, so the swap is invisible), then the hatless photo goes
+    so his loose hair doesn't ghost around the cap. Law 1 holds: only the masked cap pixels keep colour. The stencil
+    snapback left the rotation (it has no worn photo); the per-hat `fit` values are no longer used by the hero.

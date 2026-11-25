@@ -17,6 +17,9 @@ Phases 1–5 were built in one run without stops. Review items are at the bottom
 - [x] Preloader (stitched wordmark, 1.2–3.5 s, once per session), stitch thread per section
 - [x] The Crowning: pinned 220vh, hat descends and turns, lands at 70%, room bleeds, headline relaxes, callouts draw; rotation per reload
 - [x] Screenshots 1440/390 → screenshots/phase-1
+- [x] Designer review: "the hat wasn't placed naturally". Rebuilt the landing with photos of the same man wearing each
+      cap and a mask of each cap; the falling cap is cut from that photo and lands within 0.3 px of it, then hands
+      over to the photo (DESIGN.md decision 23) → screenshots/hero-fit
 
 ## Phase 2 — All sections and the shop
 - [x] Manifesto, Anatomy (pinned, six parts), The Wall (pegs, filters), Colour Rooms (pinned horizontal, shape-outside),

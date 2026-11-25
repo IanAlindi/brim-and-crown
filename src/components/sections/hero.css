@@ -1,29 +1,44 @@
-/* The Crowning: every coordinate derives from the portrait's measured head (see Hero.tsx vars). */
+/*
+ * The Crowning. The portrait is kept uncropped, and every worn version shares its coordinates (scripts/frames.ts).
+ * The falling cap is cut from the worn photo, so its box is the cap's box in that photo: it lands exactly in place.
+ */
 .hero { position: relative; }
 .hero-stage {
-  position: relative; height: 100svh; min-height: 620px; overflow: hidden; perspective: 900px;
-  --ph: min(72svh, 920px);
+  --stage-h: max(100svh, 620px);
+  position: relative; height: var(--stage-h); overflow: hidden; perspective: 900px;
+  --ph: min(82svh, 1040px);
   --pw: calc(var(--ph) * var(--p-ar));
-  --head-top: calc(100svh - var(--ph) + var(--ph) * var(--h-top));
-  --head-w: calc(var(--pw) * var(--h-w));
-  --head-cx: calc(50% + var(--pw) * (var(--h-cx) - 0.5));
-  --hat-w: calc(var(--head-w) * var(--fit-s));
+  --p-top: calc(var(--stage-h) - var(--ph));
+  --p-left: calc(50% - var(--pw) / 2);
+  --hat-w: calc(var(--pw) * var(--hb-w));
   --hat-h: calc(var(--hat-w) * var(--hat-ar));
-  --hat-l: calc(var(--head-cx) - var(--hat-w) / 2 + var(--hat-w) * var(--fit-x));
-  --hat-t: calc(var(--head-top) + var(--hat-h) * var(--fit-y));
-  --base: calc(var(--hat-t) + var(--hat-h) * 0.8);
-  --fs: clamp(3rem, 6.6vw, 7rem);
+  --hat-l: calc(var(--p-left) + var(--pw) * var(--hb-l));
+  --hb-bottom: calc(var(--p-top) + var(--ph) * (var(--hb-t) + var(--hb-h)));
+  --hat-t: calc(var(--hb-bottom) - var(--hat-h));
+  --base: calc(var(--hb-bottom) - var(--ph) * var(--hb-h) * 0.12);
+  --fs: clamp(3rem, min(6.6vw, 11svh), 7rem);
 }
-@media (max-height: 700px) and (min-width: 768px) { .hero-stage { min-height: 700px; } }
+/* short screens: a slightly smaller portrait keeps the upper callouts clear of the nav */
+@media (max-height: 880px) and (min-width: 768px) { .hero-stage { --ph: min(74svh, 1040px); } }
 
-.hero-portrait { position: absolute; bottom: 0; left: 50%; height: var(--ph); width: var(--pw); transform: translateX(-50%); }
+.hero-portrait { position: absolute; bottom: 0; left: var(--p-left); height: var(--ph); width: var(--pw); }
 .hero-portrait picture, .hero-portrait img { height: 100%; width: 100% !important; object-fit: contain; }
 /* fade the portrait into the room at the chest, like a print fading off the paper */
-.hero-portrait { -webkit-mask-image: linear-gradient(#000 70%, transparent 100%); mask-image: linear-gradient(#000 70%, transparent 100%); }
+.hero-portrait { -webkit-mask-image: linear-gradient(#000 72%, transparent 100%); mask-image: linear-gradient(#000 72%, transparent 100%); }
+/* the same man actually wearing the hat; it takes over at the moment of contact */
+.hero-worn { position: absolute; inset: 0; opacity: 0; transition: opacity 420ms var(--ease-soft); }
+.is-landed .hero-worn { opacity: 1; }
+/* once the worn photo is fully in, the hatless photo goes, so his loose hair doesn't ghost around the cap;
+   scrolling back up brings it back at once, before the worn photo fades */
+.hero-portrait > picture { transition: opacity 0s; }
+.is-landed .hero-portrait > picture { opacity: 0; transition: opacity 320ms var(--ease-soft) 440ms; }
 
 .hero-hat { position: absolute; z-index: 3; left: var(--hat-l); top: var(--hat-t); width: var(--hat-w); transform-origin: 50% 70%; will-change: transform; }
+/* the cut-out stays opaque until the worn photo is fully in (identical pixels, so the swap is invisible),
+   and comes back at once when scrolling up, before the worn photo fades out */
+.hero-hat-turn { transform-origin: 50% 70%; transition: opacity 0s; }
+.is-landed .hero-hat-turn { opacity: 0; transition: opacity 0s 460ms; }
 .hero-callouts { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
-.hero-hat-turn { transform-origin: 50% 70%; }
 .hero-callouts polyline { fill: none; stroke: var(--deep); stroke-width: .3; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset var(--breath) var(--ease-soft); }
 .hero-label { position: absolute; white-space: nowrap; color: var(--deep); transform: translate(6px, -50%); opacity: 0; transition: opacity var(--breath) var(--ease-soft); }
 .hero-label.is-left { transform: translate(calc(-100% - 6px), -50%); }
@@ -45,10 +60,9 @@
 
 @media (max-width: 767px) {
   .hero-stage {
-    --pw: min(100vw, calc(58svh * var(--p-ar)));
+    --pw: min(100vw, calc(66svh * var(--p-ar)));
     --ph: calc(var(--pw) / var(--p-ar));
     --fs: clamp(2.6rem, 13vw, 4rem);
-    --head-cx: 50%;
   }
   .hero-headline { inset: auto 0 auto 0; top: calc(var(--nav-h) + 20px); position: absolute; padding-inline: var(--margin); }
   .hero-left, .hero-right { position: static; display: inline; text-align: left; align-items: flex-start; }
@@ -65,9 +79,4 @@
   .hero-label, .hero-callouts { display: none; }
 }
 
-[data-motion="reduced"] .hero-stage { height: auto; min-height: 100svh; }
-
-/* short screens: a slightly smaller portrait lowers the head so the upper callouts clear the nav */
-@media (max-height: 880px) and (min-width: 768px) {
-  .hero-stage { --ph: min(64svh, 920px); }
-}
+[data-motion="reduced"] .hero-stage { height: auto; min-height: var(--stage-h); }
