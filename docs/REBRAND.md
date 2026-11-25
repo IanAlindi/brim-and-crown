@@ -24,7 +24,8 @@ Everything brand-specific is in **two files and one folder**. Nothing else needs
 4. Run `npm run assets`. It cuts, sizes and encodes the images, finds each hat's colour, derives the room tints and
    checks every text pair is at least 4.5:1. It fails loudly if one isn't.
 5. Choose which hats appear where, at the bottom of `content/products.ts`: `crowningOrder` (hero rotation; caps
-   that sit naturally on a head), `rooms` (four distinct colours, with a line each), `nightHat`, `anatomyHat`, `worn`.
+   that sit naturally on a head), `rooms` (four distinct colours, with a line each), `nightHat`, `anatomyHat`, `worn`,
+   and `shareHat` (the worn portrait on the home page's link preview; one of the `crowningOrder` caps).
 
 ## 3. People and places (15 minutes)
 

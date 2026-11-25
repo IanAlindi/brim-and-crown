@@ -54,7 +54,10 @@ Phases 1–5 were built in one run without stops. Review items are at the bottom
 - [ ] **Lighthouse not run:** the call was blocked by session permissions; run `npx lighthouse http://localhost:3000`
 - [x] Save-Data: no parallax, no sound; reduced motion as above
 - [x] SEO: titles, descriptions, sitemap, robots, Product and Store JSON-LD; OG placard per hat (`/hats/<slug>/opengraph-image`)
-- [ ] Link-preview check in WhatsApp itself: needs a public URL (the OG image renders: screenshots/final/og-flame-fitted.png)
+- [x] Live demo on Vercel: https://brim-and-crown.vercel.app (noindex until `NEXT_PUBLIC_SITE_URL` is set); phone check → screenshots/live
+- [x] Home link preview: the hero's resting frame as a card (`src/app/opengraph-image.tsx`, `shareHat`); every preview
+      card is served as JPEG, ~50 KB instead of ~350 KB PNG, under WhatsApp's reported ~300 KB limit
+- [ ] Link-preview check in WhatsApp itself: share the link in a chat to confirm (tags and images verified live)
 - [x] White-label docs: docs/REBRAND.md, docs/SHOOT_GUIDE.md; pitch flag `NEXT_PUBLIC_PITCH_FOR`
 - [x] Paystack adapter behind `PAYSTACK_SECRET_KEY` with signature-checked, duplicate-safe webhook (untested: no keys)
 - [x] Recording mode `?record=1&format=reel|feed` + `npm run record` (frame sequence; ~4 fps headless, see README)
