@@ -60,7 +60,7 @@ async function hats() {
     const pad = Math.round(trimmed.info.width * 0.02);
     const img = sharp(trimmed.data).extend({ top: pad, bottom: pad, left: pad, right: pad, background: { r: 0, g: 0, b: 0, alpha: 0 } });
     const { info } = await img.clone().toBuffer({ resolveWithObject: true });
-    const variants = await encode(sharp(await img.png().toBuffer()), join(dir, "hat"), [1200, 640, 360], true);
+    const variants = await encode(sharp(await img.png().toBuffer()), join(dir, "hat"), [1200, 800, 640, 360], true);
     // a small PNG for Open Graph images (next/og cannot read AVIF/WebP)
     await sharp(await img.png().toBuffer()).resize({ width: 560 }).png({ compressionLevel: 9, palette: true }).toFile(join(dir, "hat-og.png"));
     manifest.hats[slug] = { src: rel(join(dir, "hat")), width: info.width, height: info.height, variants };

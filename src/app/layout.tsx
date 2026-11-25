@@ -5,6 +5,7 @@ import "../components/sections/hero.css";
 import "../components/sections/sections.css";
 import { brand } from "@/brand/brand.config";
 import { MotionProvider } from "@/motion/MotionProvider";
+import { RecordMode } from "@/motion/RecordMode";
 import { Nav } from "@/components/Nav";
 import { BagDrawer } from "@/components/BagDrawer";
 import { Footer } from "@/components/sections/Footer";
@@ -35,6 +36,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main id="main">{children}</main>
           <Footer />
           <BagDrawer />
+          <RecordMode />
         </MotionProvider>
         <div className="grain" aria-hidden />
       </body>

@@ -18,14 +18,22 @@ export function Stitch({ eyelet = true, sway = 0.28 }: { eyelet?: boolean; sway?
   const [size, setSize] = useState({ w: 0, h: 0 });
   const id = useId().replace(/:/g, "");
   const reduced = usePrefs((s) => s.reduced);
+  const [near, setNear] = useState(false);
 
   useEffect(() => {
-    const el = host.current; if (!el) return;
+    const el = host.current?.parentElement; if (!el) return;
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setNear(true); io.disconnect(); } }, { rootMargin: "150% 0px" });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+
+  useEffect(() => {
+    const el = host.current; if (!el || !near) return;
     let t: ReturnType<typeof setTimeout>;
     const ro = new ResizeObserver(([e]) => { clearTimeout(t); t = setTimeout(() => setSize({ w: e.contentRect.width, h: e.contentRect.height }), 120); });
     ro.observe(el);
     return () => { ro.disconnect(); clearTimeout(t); };
-  }, []);
+  }, [near]);
 
   const { w, h } = size;
   let d = "";

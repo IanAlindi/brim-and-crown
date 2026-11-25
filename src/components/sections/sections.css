@@ -18,11 +18,11 @@
 .anatomy { position: relative; }
 .anatomy-stage { min-height: 100svh; padding-block: calc(var(--nav-h) + 32px) 48px; display: flex; flex-direction: column; justify-content: center; }
 .anatomy-drawing { padding-inline: 6%; }
-.anatomy-drawing svg text { font-family: var(--font-display); font-size: 2.1px; font-weight: 600; letter-spacing: .08em; fill: var(--deep); }
-.anatomy-drawing .dim line { stroke: var(--deep); stroke-width: .18; opacity: 0; transition: opacity var(--breath) var(--ease-soft); }
+.anatomy-drawing svg text { font-family: var(--font-display); font-size: 2.6px; font-weight: 600; letter-spacing: .08em; fill: var(--deep); }
+.anatomy-drawing .dim line { stroke: var(--deep); stroke-width: .24; opacity: 0; transition: opacity var(--breath) var(--ease-soft); }
 .anatomy-drawing .dim text { opacity: 0; transition: opacity var(--breath) var(--ease-soft); }
 .anatomy-drawing .dim[data-on="true"] line, .anatomy-drawing .dim[data-on="true"] text { opacity: 1; }
-.anatomy-drawing .part polyline { fill: none; stroke: var(--deep); stroke-width: .18; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset var(--breath) var(--ease-soft); }
+.anatomy-drawing .part polyline { fill: none; stroke: var(--deep); stroke-width: .24; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset var(--breath) var(--ease-soft); }
 .anatomy-drawing .part circle { fill: var(--deep); opacity: .35; transition: opacity var(--breath) var(--ease-soft); }
 .anatomy-drawing .part .wash { fill: var(--deep); opacity: 0; transition: opacity var(--breath) var(--ease-soft), r var(--breath) var(--ease-soft); }
 .anatomy-drawing .part text { opacity: 0; transition: opacity var(--breath) var(--ease-soft); }
@@ -61,10 +61,10 @@
 .room { width: 100vw; min-height: 100svh; display: flex; align-items: center; }
 .room-inner { width: 100%; padding-block: calc(var(--nav-h) + 24px) 48px; }
 .room-title { margin-bottom: 4vh; max-width: 12ch; }
-.room-body { max-width: 1200px; }
+.room-body { max-width: min(1180px, 88vw); }
 .room-hat { float: left; width: min(44vw, 620px); margin-right: 24px; shape-image-threshold: 0.4; shape-margin: 24px; transition: transform 200ms linear; }
-.room-line { font-size: clamp(1.8rem, 1rem + 2.6vw, 3.6rem); line-height: 1.12; margin: 6vh 0 0; max-width: 16ch; }
-.room-meta { clear: both; display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; padding-top: 24px; border-top: 1px solid var(--hairline); }
+.room-line { font-size: clamp(1.8rem, 1rem + 2.6vw, 3.6rem); line-height: 1.12; margin: 0; padding-top: 14vh; }
+.room-meta { clear: both; margin-top: 24px; display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; padding-top: 24px; border-top: 1px solid var(--hairline); }
 @media (max-width: 767px) {
   .rooms-track { display: block; width: auto; }
   .room { width: auto; min-height: 90svh; }
@@ -145,3 +145,10 @@
 textarea.field { resize: vertical; }
 .checkout input[type="radio"] { accent-color: var(--ink); width: 18px; height: 18px; }
 .checkout-receipt { padding: 28px; background: var(--room-deep-bg); }
+
+.placard-compact .tnum { white-space: nowrap; }
+@media (max-width: 767px) { .placard-compact > span:last-child { flex-wrap: wrap; gap: 2px 8px; } }
+
+@media (min-width: 768px) { .product-sticky { display: none; } }
+
+.checkout, .product { min-height: 100svh; }

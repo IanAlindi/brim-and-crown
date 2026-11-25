@@ -12,6 +12,12 @@
           "webp": "/products/corduroy-camp-cap/hat-1200.webp"
         },
         {
+          "w": 800,
+          "h": 640,
+          "avif": "/products/corduroy-camp-cap/hat-800.avif",
+          "webp": "/products/corduroy-camp-cap/hat-800.webp"
+        },
+        {
           "w": 640,
           "h": 512,
           "avif": "/products/corduroy-camp-cap/hat-640.avif",
@@ -35,6 +41,12 @@
           "h": 1089,
           "avif": "/products/faded-olive-dad-cap/hat-1200.avif",
           "webp": "/products/faded-olive-dad-cap/hat-1200.webp"
+        },
+        {
+          "w": 800,
+          "h": 726,
+          "avif": "/products/faded-olive-dad-cap/hat-800.avif",
+          "webp": "/products/faded-olive-dad-cap/hat-800.webp"
         },
         {
           "w": 640,
@@ -62,6 +74,12 @@
           "webp": "/products/faux-fur-bucket/hat-1200.webp"
         },
         {
+          "w": 800,
+          "h": 694,
+          "avif": "/products/faux-fur-bucket/hat-800.avif",
+          "webp": "/products/faux-fur-bucket/hat-800.webp"
+        },
+        {
           "w": 640,
           "h": 556,
           "avif": "/products/faux-fur-bucket/hat-640.avif",
@@ -85,6 +103,12 @@
           "h": 981,
           "avif": "/products/fisherman-cap/hat-1200.avif",
           "webp": "/products/fisherman-cap/hat-1200.webp"
+        },
+        {
+          "w": 800,
+          "h": 654,
+          "avif": "/products/fisherman-cap/hat-800.avif",
+          "webp": "/products/fisherman-cap/hat-800.webp"
         },
         {
           "w": 640,
@@ -112,6 +136,12 @@
           "webp": "/products/flame-fitted/hat-1200.webp"
         },
         {
+          "w": 800,
+          "h": 660,
+          "avif": "/products/flame-fitted/hat-800.avif",
+          "webp": "/products/flame-fitted/hat-800.webp"
+        },
+        {
           "w": 640,
           "h": 528,
           "avif": "/products/flame-fitted/hat-640.avif",
@@ -135,6 +165,12 @@
           "h": 1062,
           "avif": "/products/graffiti-trucker/hat-1200.avif",
           "webp": "/products/graffiti-trucker/hat-1200.webp"
+        },
+        {
+          "w": 800,
+          "h": 708,
+          "avif": "/products/graffiti-trucker/hat-800.avif",
+          "webp": "/products/graffiti-trucker/hat-800.webp"
         },
         {
           "w": 640,
@@ -162,6 +198,12 @@
           "webp": "/products/patchwork-cap/hat-1200.webp"
         },
         {
+          "w": 800,
+          "h": 773,
+          "avif": "/products/patchwork-cap/hat-800.avif",
+          "webp": "/products/patchwork-cap/hat-800.webp"
+        },
+        {
           "w": 640,
           "h": 618,
           "avif": "/products/patchwork-cap/hat-640.avif",
@@ -185,6 +227,12 @@
           "h": 970,
           "avif": "/products/splatter-bucket/hat-1200.avif",
           "webp": "/products/splatter-bucket/hat-1200.webp"
+        },
+        {
+          "w": 800,
+          "h": 647,
+          "avif": "/products/splatter-bucket/hat-800.avif",
+          "webp": "/products/splatter-bucket/hat-800.webp"
         },
         {
           "w": 640,
@@ -212,6 +260,12 @@
           "webp": "/products/stencil-snapback/hat-1200.webp"
         },
         {
+          "w": 800,
+          "h": 649,
+          "avif": "/products/stencil-snapback/hat-800.avif",
+          "webp": "/products/stencil-snapback/hat-800.webp"
+        },
+        {
           "w": 640,
           "h": 519,
           "avif": "/products/stencil-snapback/hat-640.avif",
@@ -235,6 +289,12 @@
           "h": 948,
           "avif": "/products/sun-visor/hat-1200.avif",
           "webp": "/products/sun-visor/hat-1200.webp"
+        },
+        {
+          "w": 800,
+          "h": 632,
+          "avif": "/products/sun-visor/hat-800.avif",
+          "webp": "/products/sun-visor/hat-800.webp"
         },
         {
           "w": 640,

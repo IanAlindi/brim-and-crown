@@ -231,3 +231,15 @@ Open Font License 1.1 (Production Type, on Google Fonts). Neither font is on the
 | Delivery lane | …Free pickup at the studio. | …Free pickup at the shop. |
 | Footer disclaimer | TAJI is a concept store by &lt;designer name&gt;. Brand, products, prices and delivery terms are fictional. | Brim & Crown is a concept shop by &lt;designer name&gt;. Hats are AI-generated examples; prices and delivery terms are fictional. |
 | Product names | Murram, Kahawa… (one invented name per hat) | Plain descriptive names ("Six-panel cap", "Bucket hat"); the colour name sits on the placard's second line. |
+
+## Decisions made during the build (25 Nov 2026)
+
+18. **Fonts via `next/font/google`**, which downloads the OFL files at build time and serves them from the site's own
+    domain (no requests to Google at runtime). Replaces decision 11's manual download.
+19. **The hero is one image, not a 24-frame sequence:** the hat descends with a scroll-scrubbed 3D turn (GSAP) and lands
+    on a head found automatically by `scripts/frames.ts`. Per-hat `fit` values in `content/products.ts` fine-tune it.
+20. **Hero headline size** settled at `clamp(3rem, 6.6vw, 7rem)` beside the head (95 px at 1440).
+21. **Callouts and drawings use uniformly scaled SVG strokes.** `vector-effect: non-scaling-stroke` combined with
+    `pathLength` dashes renders broken in Chrome.
+22. **Performance trade-off recorded:** the JS budget is over by 30–60 KB (see README); not refactored without the
+    designer's say.

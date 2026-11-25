@@ -48,7 +48,7 @@ const base: Omit<Product, "image" | "side" | "palette">[] = [
     sizes: ["One size"], sizeNote: "Adjustable 55–60 cm, cloth strap", note: "Cream contrast stitching and a rope across the brim.",
     callouts: [
       { label: "Crown · 10 cm", x: 0.5, y: 0.12, dx: -0.55, dy: -0.18 },
-      { label: "Rope · braided cotton", x: 0.42, y: 0.64, dx: 0.62, dy: -0.36 },
+      { label: "Rope · braided cotton", x: 0.74, y: 0.6, dx: 0.62, dy: -0.36 },
       { label: "Brim · 6.5 cm", x: 0.12, y: 0.82, dx: -0.22, dy: 0.36 },
     ],
     fit: { scale: 1.32, x: -0.04, y: -0.44, rotate: -4 },

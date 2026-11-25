@@ -58,3 +58,16 @@ as fallbacks until the photos exist.
 | `/research/screens/**` | Screenshots and extraction output of the 12 references (plus Lenis and Dribbble search grids) | © the site owners; reference only | **reference only** |
 
 `/public/CREDITS.md` will be created in Phase 1 and list every shipped asset with its licence.
+
+## Generated with Magnific, 25 Nov 2026 (all GPT 2.6, quality high, 2k)
+
+| File (assets-src/) | Use | Settings | Credits |
+|---|---|---|---|
+| hats/round-1/*.png (10: graffiti-trucker, splatter-bucket, flame-fitted, stencil-snapback, patchwork-cap, faux-fur-bucket, corduroy-camp-cap, faded-olive-dad-cap, sun-visor, fisherman-cap) | products, hero, rooms | 1:1, transparent background; prompts in docs/HAT_PROMPTS.md | 175 each |
+| hats/side/faded-olive-dad-cap-side.png | Anatomy | 1:1, transparent, reference: faded olive dad cap | 175 |
+| portrait/portrait-a.png (+ portrait-b, unused) | hero | 3:4, transparent; synthetic person, placeholder for client launches | 175 each |
+| worn/*.png (6: biashara-street, kenyatta-avenue, ngong-road, westlands, uhuru-park, kilimani) | Worn in Nairobi, product pages | 3:4 or 4:3, hat as reference image, selective colour; synthetic people | 175 each |
+| hats/first-test/*.png (4) | reference only | 2 × Nano Banana 2.1, 2 × GPT 2.6 | 480 total |
+
+Total: about 4,500 credits. Processed outputs (AVIF/WebP, OG PNGs) are in `public/products`, `public/portrait`, `public/worn`.
+Commercial use: check Magnific's terms before a client launch. People are AI-generated, not real individuals.

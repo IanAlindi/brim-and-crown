@@ -39,7 +39,7 @@ export function Checkout({ provider }: { provider: "mock" | "paystack" }) {
   const total = subtotal + z0.fee;
   const afterCutoff = mounted && new Date().getHours() >= 14;
 
-  if (!mounted) return <div className="product wrap" />;
+  if (!mounted) return <section className="product wrap checkout" aria-busy="true"><h1 className="t-title m-0">Checkout</h1></section>;
   if (step !== "done" && rows.length === 0) {
     return (
       <section className="product wrap">

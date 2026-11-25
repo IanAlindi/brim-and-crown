@@ -7,5 +7,5 @@ next-env.d.ts
 !.env.example
 # large generated masters (2048px PNG); processed web images live in public/
 assets-src/**/*.png
-recordings/*.webm
+recordings/
 .lighthouse/

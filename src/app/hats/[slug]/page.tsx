@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { preload } from "react-dom";
 import type { Metadata } from "next";
 import { products, getProduct, worn } from "@content/products";
 import images from "@content/images.generated.json";
@@ -22,6 +23,8 @@ type Entry = { width: number; height: number; variants: { w: number; h: number; 
 export default async function HatPage({ params }: Props) {
   const p = getProduct((await params).slug);
   if (!p) notFound();
+  const v = [...p.image.variants].sort((a, b) => a.w - b.w);
+  preload(v[v.length - 1].avif, { as: "image", type: "image/avif", fetchPriority: "high", imageSrcSet: v.map((x) => `${x.avif} ${x.w}w`).join(", "), imageSizes: "(min-width: 768px) 55vw, 100vw" });
   const w = worn.find((x) => x.hat === p.slug);
   const wornEntry = w ? (images as unknown as { worn: Record<string, Entry> }).worn[w.slug] : undefined;
   const jsonLd = {
