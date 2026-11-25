@@ -30,6 +30,17 @@ Environment variables: `PAYSTACK_SECRET_KEY` (switches checkout from the mock to
 `NEXT_PUBLIC_SITE_URL` (canonical URLs, sitemap), `NEXT_PUBLIC_PITCH_FOR` ("Concept for <client>" in the footer).
 URL flags for testing: `?reduced` (reduced motion), `?savedata` (data saver), `?record=1&format=reel|feed`.
 
+## Live demo and deploys
+
+Live at **https://brim-and-crown.vercel.app** (Vercel project `brim-and-crown`, code in the private GitHub repo
+`IanAlindi/brim-and-crown`).
+
+- **Push to `main`** and Vercel builds and publishes it to the live address within a couple of minutes.
+- **Push any other branch** and Vercel builds a preview with its own address, visible only to people signed in to the
+  Vercel team, so work in progress stays private.
+- The demo asks search engines not to index it. At launch on a real domain, set `NEXT_PUBLIC_SITE_URL` in the Vercel
+  project and that switches off (`src/brand/site.ts`).
+
 ## Installed versions
 
 Next.js 16.4.6 (Turbopack, App Router) · React 19.3.1 · TypeScript 5.9.3 (strict) · Tailwind CSS 4.3.5 ·
