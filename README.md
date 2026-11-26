@@ -1,7 +1,9 @@
 # Brim & Crown
 
 A hat shop built as a quiet grey gallery where the only colour belongs to the hats. A sellable template for any
-headwear client: re-skin it in under an hour ([docs/REBRAND.md](docs/REBRAND.md)).
+headwear client: re-skin it in under an hour ([docs/REBRAND.md](docs/REBRAND.md)). The style itself, written as a
+build prompt for any kind of website, is in the prompt library:
+[The Quiet Gallery](https://github.com/IanAlindi/prompts/tree/main/website-styles/quiet-gallery).
 
 The demo shop is fictional: hats, people and street photos are AI-generated (Magnific, GPT 2.6); prices, contacts and
 delivery terms are made up, and the footer says so.
